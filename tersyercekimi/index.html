@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#022135" />
+    <title>Ters Yerçekimi</title>
+    <meta name="description" content="Tek dokunuşla yerçekimini çevir! Minik robotla dört gezegende 20 bölüm, sonsuz mod ve yıldız mağazası. Tarayıcıda ücretsiz oyna." />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="icons/icon.svg" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Ters Yerçekimi" />
+    <!-- Paylaşım önizlemesi (oyun salvastudio.co/tersyercekimi/ adresinde yayında) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Salva Studio" />
+    <meta property="og:title" content="Ters Yerçekimi" />
+    <meta property="og:description" content="Tek dokunuşla yerçekimini çevir! Tarayıcıda ücretsiz oyna." />
+    <meta property="og:url" content="https://salvastudio.co/tersyercekimi/" />
+    <meta property="og:image" content="https://salvastudio.co/tersyercekimi/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;800&display=swap" rel="stylesheet" />
+    <style>
+      html, body { margin: 0; height: 100%; background: #022135; overflow: hidden; }
+      body { touch-action: manipulation; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
+      #game { width: 100%; height: 100dvh; background: #04182a url('ui/cave.svg') center / cover no-repeat; }
+      #game.mapping { background: #061735; }
+      #game.playing { box-shadow: inset 0 0 0 100vmax #031327ad; }
+      #game.running { background: #022135; box-shadow: none; }
+    </style>
+    <script type="module" crossorigin src="./assets/index-D-w4nXha.js"></script>
+  </head>
+  <body>
+    <div id="game"></div>
+  </body>
+</html>

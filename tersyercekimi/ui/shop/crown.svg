@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120">
+  <title>Taç</title>
+  <defs>
+    <linearGradient id="metal" x2="0" y2="1">
+      <stop stop-color="#fff5a0"/><stop offset=".49" stop-color="#ffc947"/><stop offset="1" stop-color="#ef8422"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(5 80 60)" stroke="#051a2f" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <g id="pin" transform="translate(38 21) scale(1.03)">
+      <path d="M22 38L2 2" stroke-width="11"/>
+      <path d="M22 38L2 2" stroke="#fff3d4"/>
+      <circle r="11.5" fill="#ff504a"/>
+      <circle cx="-3.3" cy="-4.3" r="3.5" fill="white" stroke="none"/>
+    </g>
+    <g id="hat">
+      <path d="M33 81L41 46 79 72 120 37 128 82Z" fill="#d47423"/>
+      <path d="M28 89L14 39 53 61 80 20 107 61 146 39 132 89Z" fill="url(#metal)"/>
+      <path d="M26 55L32 75 47 70M68 48L79 32M120 63L134 55" stroke="#fff7b5" fill="none"/>
+      <g fill="url(#metal)">
+        <circle cx="14" cy="37" r="8"/><circle cx="80" cy="17" r="10"/><circle cx="146" cy="37" r="8"/>
+        <path d="M24 89Q24 82 31 81Q80 74 129 81Q136 82 136 89V99Q136 106 128 105Q80 98 32 105Q24 106 24 99Z"/>
+      </g>
+      <path d="M34 88L57 86M103 86L124 88" stroke="#fff8af"/>
+      <path d="M60 80L80 54 100 80 80 105Z" fill="#fff2a2" stroke-width="3.5"/>
+      <path d="M67 80L80 63 93 80 80 96Z" fill="#a166ec" stroke="#733383" stroke-width="3"/>
+      <path d="M67 80L80 63V80Z" fill="#f9cdff" stroke="none"/>
+      <path d="M80 96V80H93Z" fill="#7336b5" stroke="none"/>
+      <path d="M37 94H49M111 94H123" stroke="#b96126" stroke-width="4"/>
+      <path d="M76 16L79 13M11 36L13 34M143 36L145 34" stroke="white" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

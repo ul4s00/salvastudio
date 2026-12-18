@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <title>Kumora — Ay Kemeri</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#002e47"/><stop offset=".27" stop-color="#005b75"/>
+      <stop offset=".56" stop-color="#08a6ab"/><stop offset=".8" stop-color="#14babb"/><stop offset="1" stop-color="#00687b"/>
+    </linearGradient>
+    <radialGradient id="day" cx=".63" cy=".61" r=".58" gradientTransform="translate(0 .244) scale(1 .6)">
+      <stop stop-color="#87ffda"/><stop offset=".28" stop-color="#39e8ca"/><stop offset=".76" stop-color="#16c7bb" stop-opacity=".16"/><stop offset="1" stop-color="#00b9b5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="#00dbe5" stop-opacity=".09"/><stop offset=".52" stop-color="#1ff5ea" stop-opacity=".24"/><stop offset="1" stop-color="#15ebdc" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="arch" x1=".52" y1=".04" x2=".37" y2=".87">
+      <stop stop-color="#376775"/><stop offset=".26" stop-color="#136678"/><stop offset=".64" stop-color="#057b8b"/><stop offset="1" stop-color="#13b7b4"/>
+    </linearGradient>
+    <linearGradient id="shade" x1=".52" y1=".1" x2=".33" y2="1">
+      <stop stop-color="#00586e"/><stop offset=".61" stop-color="#007d90"/><stop offset="1" stop-color="#0db2af"/>
+    </linearGradient>
+    <linearGradient id="sun" x1=".52" y1=".19" x2=".64" y2=".4">
+      <stop stop-color="#ffc171"/><stop offset=".39" stop-color="#e39158" stop-opacity=".8"/><stop offset="1" stop-color="#ffc698" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rim" x1=".96" y1=".04" x2=".08" y2="1">
+      <stop stop-color="#ffad62"/><stop offset=".64" stop-color="#ffbf7b"/><stop offset="1" stop-color="#ffac69" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="spire" x1=".25" y1=".12" x2=".4" y2="1">
+      <stop stop-color="#005a70"/><stop offset="1" stop-color="#01979e"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H800V800H0Z"/>
+  <path fill="url(#day)" d="M0 0H800V800H0Z"/>
+  <path fill="url(#light)" d="M199 0H273L20 504H0V316Z"/>
+  <path fill="url(#light)" d="M245 0H334L147 474H0Z"/>
+  <!-- Uzaktaki kaya sütunları -->
+  <path fill="#0cacab" d="M0 468L131 429 221 450 261 440 280 437 285 410 292 409 295 426 300 424 305 381 313 383 318 424 337 438 455 474 480 470 484 446 492 447 494 465 499 464 503 427 510 425 515 428 519 454 525 457 529 474 556 483 588 482 644 494 707 452 800 443V800H0Z"/>
+  <path fill="#1dc0b6" d="M289 497L423 476 477 489 490 496 533 501 555 498 603 507 700 467V800H289Z"/>
+  <path fill="url(#spire)" d="M0 308L34 286 54 291 57 309 63 306 71 250 86 244 99 249 105 323 109 329 116 367 128 373 132 339 139 336 145 339 150 391 175 405 242 413 254 443 308 482 290 570H0Z"/>
+  <path fill="#004058" opacity=".3" d="M86 244L99 249 105 323 109 329 116 367 92 342Z"/>
+  <path fill="url(#arch)" d="M232 499L331 428 344 405 356 400 375 343 397 326 408 290 435 266 459 257 475 240 499 229 526 225 544 211 571 205 598 202 636 211 658 231 689 246 708 284 737 300 755 336 800 356V585L605 560 625 497 645 457 666 440 667 391 653 351 634 321 614 304 595 293 565 287 533 292 505 307 477 339 452 385 440 434 436 488 451 524Z"/>
+  <path fill="url(#shade)" d="M391 510L411 400 443 340 467 309 501 277 533 261 588 250 639 269 674 305 697 354 707 414 672 508 609 553 625 497 645 457 666 440 667 391 653 351 634 321 614 304 595 293 565 287 533 292 505 307 477 339 452 385 440 434 436 488 451 524Z"/>
+  <path fill="#58d3c8" opacity=".1" d="M417 329L444 276 487 250 548 235 588 250 533 261 501 277 475 274ZM588 250L621 234 657 239 636 211 598 202 568 216 548 235Z"/>
+  <path fill="url(#sun)" d="M317 440L344 405 356 400 375 343 397 326 408 290 435 266 459 257 475 240 499 229 526 225 544 211 571 205 598 202 636 211 584 214 553 231 508 240 479 266 444 281 418 325 390 346 371 400 350 409Z"/>
+  <path fill="url(#rim)" d="M356 400L375 343 397 326 408 290 435 266 459 257 475 240 499 229 526 225 544 211 571 205 598 202 566 209 552 214 531 226 500 232 482 243 462 259 440 269 409 294 398 328 377 346Z"/>
+  <path fill="#ffc288" opacity=".4" d="M408 290L419 308 397 326ZM459 257L444 281 479 266 487 250ZM526 225L553 231 584 214 571 205Z"/>
+  <path fill="#99ffeb" d="M576 332A20 20 0 1 0 596 362 19 19 0 0 1 576 332Z"/>
+  <path fill="#0ba8ab" d="M0 490L273 470 399 502 465 506 542 527 629 507 731 431 800 420V800H0Z"/>
+</svg>

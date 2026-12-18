@@ -1,0 +1,315 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="212" height="286" viewBox="-2 0 212 286" stroke-linejoin="round" stroke-linecap="round" font-family="Rubik, sans-serif"><defs>
+    <g id="count" transform="translate(-480 -32)"><path d="M480 7 488 23 506 25 493 38 496 56 480 47 464 56 467 38 454 25 472 23Z" fill="#ffd84d" stroke="#ffbe25" stroke-width="4" /></g>
+    <g id="back" transform="translate(-32 -32)"><path d="M28 13L9 32 28 51M11 32H55" stroke-width="12" fill="none" stroke="#fff1cd" /></g>
+    <g id="lock" transform="translate(-96 -32)"><g stroke="#041935" stroke-width="5" fill="#fff2d4">
+      <path d="M78 29V20a18 18 0 0 1 36 0v9H102V20a6 6 0 0 0-12 0v9Z" />
+      <rect x="73" y="24" width="46" height="36" rx="8" />
+      <circle cx="96" cy="39" r="4" fill="#041935" /><path d="M96 41V49" stroke-width="7" />
+    </g>
+    </g>
+    <g id="action"><defs>
+    <linearGradient id="face" x2="0" y2="1">
+      <stop stop-color="#ffe87a" /><stop offset=".48" stop-color="#ffc537" />
+      <stop offset=".49" stop-color="#ffb52a" /><stop offset="1" stop-color="#ff9822" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="436" height="124" rx="44" fill="#d65e16" stroke="#051a30" stroke-width="8" />
+  <rect x="10" y="9" width="424" height="108" rx="36" fill="url(#face)" stroke="#ffdc5d" stroke-width="5" />
+  <path d="M24 34Q30 18 52 18H118M130 18H146" stroke="#fffbbe" stroke-width="7" stroke-linecap="round" fill="none" />
+  <path d="M397 109Q423 108 424 81" stroke="#ffcb46" stroke-width="6" stroke-linecap="round" fill="none" /></g>
+<g id="pilot-plain" transform="scale(5)">
+
+  <defs>
+    <linearGradient id="plainIvory" x2=".16" y2="1">
+      <stop stop-color="#fffef3" />
+      <stop offset=".76" stop-color="#ffefcf" />
+      <stop offset="1" stop-color="#b9d3cf" />
+    </linearGradient>
+    <linearGradient id="plainScreen" x2=".3" y2="1">
+      <stop stop-color="#17344d" />
+      <stop offset="1" stop-color="#041229" />
+    </linearGradient>
+  </defs>
+  <g stroke="#051a2f" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M37 67L25 76 18 73M43 65L51 72 55 78" fill="none" stroke-width="9" />
+    <path d="M34 69L25 76 18 73M45 66L51 72 55 78" fill="none" stroke="#42627a" stroke-width="4.4" />
+    <g transform="rotate(33 17 73)">
+      <rect x="10" y="66" width="15" height="17" rx="4" fill="url(#plainIvory)" />
+      <path d="M10 70V79" stroke="#ff9634" stroke-width="4" />
+    </g>
+    <g transform="rotate(-11 57 80)">
+      <path d="M48 77Q48 73 51 73H59L68 79V87H48Z" fill="url(#plainIvory)" />
+      <path d="M50 84H66" stroke="#ff9d2e" stroke-width="4" />
+    </g>
+    <path d="M25 54L34 72H50L56 54" fill="#3a536e" />
+    <path d="M34 61H51L47 69H37Z" fill="#ffad38" />
+    <path d="M40 64H45" stroke="#fff4bf" />
+    <path d="M32 58L19 65 13 61M53 61L61 65 69 60" fill="none" stroke-width="7" />
+    <rect x="6" y="55" width="15" height="14" rx="5" fill="url(#plainIvory)" transform="rotate(25 13 62)" />
+    <rect x="61" y="54" width="14" height="13" rx="5" fill="#ffe2b7" transform="rotate(-32 68 60)" />
+    <g transform="rotate(5 42 37)">
+      <path d="M33 24L26 11" stroke-width="5" />
+      <path d="M33 24L26 11" stroke="#fff3d4" />
+      <circle cx="25" cy="10" r="5.3" fill="#ff504a" />
+      <circle cx="23.5" cy="8" r="1.6" fill="white" stroke="none" />
+      <rect x="11" y="19" width="58" height="41" rx="11" fill="#8eabb4" />
+      <rect x="18" y="19" width="51" height="41" rx="10" fill="url(#plainIvory)" stroke-width="1.4" />
+      <path d="M26 23H46" stroke="white" />
+      <rect x="8" y="31" width="10" height="17" rx="4" fill="#ff9932" />
+      <path d="M12 36V42" stroke="#ffe792" />
+      <rect x="24" y="26" width="42" height="28" rx="8" fill="url(#plainScreen)" stroke-width="1.5" />
+      <path d="M27 36Q27 29 33 29H44L35 36Z" fill="#477087" stroke="none" opacity=".56" />
+      <path d="M38 36V44M55 36V44" stroke="#62ffe6" stroke-width="6.4" />
+      <path d="M38 35.5V37M55 35.5V37" stroke="#e4fffd" stroke-width="3.5" />
+    </g>
+  </g>
+</g>
+    <g id="cap">
+
+  <defs>
+    <linearGradient id="capFabric" x2=".22" y2="1">
+      <stop stop-color="#90ffea" /><stop offset=".53" stop-color="#2beac4" /><stop offset="1" stop-color="#0bada4" />
+    </linearGradient>
+  </defs>
+  <g transform="rotate(5 80 60)" stroke="#051a2f" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <g id="cap-pin" transform="translate(15 23) scale(0.98)">
+      <path d="M31 39L2 2" stroke-width="11" />
+      <path d="M31 39L2 2" stroke="#fff3d4" />
+      <circle r="11.5" fill="#ff504a" />
+      <circle cx="-3.3" cy="-4.3" r="3.5" fill="white" stroke="none" />
+    </g>
+    <g id="cap-piece">
+      <rect x="61" y="14" width="21" height="14" rx="7" fill="#ffad38" />
+      <path d="M67 19H72" stroke="#fff5c0" stroke-width="3" />
+      <path d="M14 82C14 46 35 23 70 23C107 23 126 45 128 79L69 87 18 90Z" fill="#0eb4aa" />
+      <path d="M18 77Q18 54 37 39Q27 56 32 76Z" fill="#0a8791" stroke="none" />
+      <path d="M73 24Q47 33 45 77" stroke="#087582" stroke-width="3.5" fill="none" />
+      <path d="M61 80Q62 33 78 24Q123 27 128 77Z" fill="url(#capFabric)" stroke="#086675" stroke-width="3" />
+      <path d="M78 24Q123 27 128 77" fill="none" />
+      <path d="M30 51Q39 36 57 32M65 30L67 30" stroke="#a9fff1" fill="none" />
+      <path d="M80 51L92 40 105 51M80 63L92 52 105 63" stroke="#05656d" stroke-width="9" fill="none" />
+      <path d="M80 49L92 38 105 49M80 61L92 50 105 61" stroke="#fff6e6" stroke-width="6" fill="none" />
+      <path d="M14 80Q14 75 20 75L70 74 71 88 20 92Q14 93 14 87Z" fill="#11b5a7" />
+      <path d="M23 81L42 80" stroke="#7affea" stroke-width="3.5" />
+      <path d="M65 86Q64 79 76 76L133 77 153 92Q156 99 139 99Q105 100 65 86Z" fill="#0b5464" />
+      <path d="M65 86Q63 77 70 74Q105 66 130 74Q154 81 153 94Q152 97 146 94Q115 79 65 86Z" fill="#47efd0" />
+      <path d="M78 78Q92 75 109 76M117 77H120" stroke="#dffff4" fill="none" stroke-width="3.5" />
+    </g>
+  </g>
+</g>
+    <g id="cap-item" stroke="#051a2f" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"><use xlink:href="#cap-piece" /></g>
+    <g id="beanie">
+
+  <defs>
+    <linearGradient id="knit" x2="0" y2="1">
+      <stop stop-color="#d4b5ff" /><stop offset=".52" stop-color="#9963ed" /><stop offset="1" stop-color="#5435a0" />
+    </linearGradient>
+  </defs>
+  <g transform="rotate(5 80 60)" stroke="#051a2f" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <g id="beanie-pin" transform="translate(21 25) scale(1.02)">
+      <path d="M27 32L2 2" stroke-width="11" />
+      <path d="M27 32L2 2" stroke="#fff3d4" />
+      <circle r="11.5" fill="#ff504a" />
+      <circle cx="-3.3" cy="-4.3" r="3.5" fill="white" stroke="none" />
+    </g>
+    <g id="beanie-piece">
+      <path d="M62 35Q50 34 51 23Q47 14 58 12Q64 3 74 9Q85 6 88 17Q96 27 85 35Z" fill="#ffb339" />
+      <path d="M59 21Q61 14 68 15" stroke="#fff6bd" fill="none" />
+      <path d="M23 86Q23 50 53 35Q64 30 78 31Q130 31 137 84Z" fill="url(#knit)" />
+      <path d="M61 37Q47 50 46 72M76 35Q68 50 70 67M89 36Q99 48 99 67M105 42Q119 54 121 72" fill="none" stroke="#7645bc" stroke-width="3.5" />
+      <path d="M32 64L40 58 50 65 60 56 70 64 80 55 90 64 100 56 110 65 120 58 127 65" fill="none" stroke="#ffefce" stroke-width="5.5" />
+      <path d="M17 83Q17 74 26 73Q80 66 134 73Q143 74 143 83V99Q143 108 134 106Q80 99 26 106Q17 108 17 99Z" fill="url(#knit)" />
+      <path d="M29 86V96M40 85V95M51 84V94M62 83V93M73 83V93M84 83V93M95 84V94M131 86V96" stroke="#583696" stroke-width="4.5" />
+      <rect x="102" y="77" width="22" height="23" rx="5" fill="#ffad38" stroke-width="3" />
+      <path d="M108 91L113 86 118 91" fill="none" stroke="#fffbde" stroke-width="3.5" />
+      <path d="M40 50L46 45M26 81L44 79" stroke="#e9d4ff" stroke-width="4" />
+    </g>
+  </g>
+</g>
+    <g id="beanie-item" stroke="#051a2f" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"><use xlink:href="#beanie-piece" /></g>
+    <g id="cowboy">
+
+  <defs>
+    <linearGradient id="felt" x2=".08" y2="1">
+      <stop stop-color="#ffe3a0" /><stop offset=".48" stop-color="#eba75b" /><stop offset="1" stop-color="#ad542d" />
+    </linearGradient>
+  </defs>
+  <g transform="rotate(5 80 60)" stroke="#051a2f" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <g id="cowboy-pin" transform="translate(20 24) scale(0.93)">
+      <path d="M34 33L2 2" stroke-width="11" />
+      <path d="M34 33L2 2" stroke="#fff3d4" />
+      <circle r="11.5" fill="#ff504a" />
+      <circle cx="-3.3" cy="-4.3" r="3.5" fill="white" stroke="none" />
+    </g>
+    <g id="cowboy-piece">
+      <path d="M106 72C133 68 139 45 150 51Q162 62 146 80Q140 88 127 92Z" fill="#99482d" />
+      <path d="M32 83L43 33Q46 17 62 22L78 27Q84 29 91 26L103 23Q116 19 119 35L130 82Z" fill="url(#felt)" />
+      <path d="M48 37Q56 42 60 65L38 68Z" fill="#bf6b39" stroke="none" />
+      <path d="M49 42L51 35Q52 29 58 30L68 33M77 36L81 37" fill="none" stroke="#fff1be" />
+      <path d="M37 57Q80 68 124 56L129 76Q80 88 33 78Z" fill="#71352b" />
+      <path d="M45 65L48 66M56 67L59 67M67 68L70 68M117 65L120 64" stroke="#c87f45" stroke-width="3" />
+      <path d="M78 70L95 55 112 69 95 85Z" fill="#ffbe49" stroke-width="3.5" />
+      <path d="M86 70L95 62 104 69 95 77Z" fill="#55f5d5" stroke="#155659" stroke-width="2" />
+      <path d="M7 61Q7 51 17 55Q39 84 85 81Q135 75 150 88Q157 98 144 99Q82 92 46 99Q11 103 7 61Z" fill="url(#felt)" />
+      <path d="M15 66Q25 87 48 88L62 87M117 87L133 89M144 60L140 65" fill="none" stroke="#ffe2a1" />
+    </g>
+  </g>
+</g>
+    <g id="cowboy-item" stroke="#051a2f" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"><use xlink:href="#cowboy-piece" /></g>
+    <g id="crown">
+
+  <defs>
+    <linearGradient id="metal" x2="0" y2="1">
+      <stop stop-color="#fff5a0" /><stop offset=".49" stop-color="#ffc947" /><stop offset="1" stop-color="#ef8422" />
+    </linearGradient>
+  </defs>
+  <g transform="rotate(5 80 60)" stroke="#051a2f" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <g id="crown-pin" transform="translate(38 21) scale(1.03)">
+      <path d="M22 38L2 2" stroke-width="11" />
+      <path d="M22 38L2 2" stroke="#fff3d4" />
+      <circle r="11.5" fill="#ff504a" />
+      <circle cx="-3.3" cy="-4.3" r="3.5" fill="white" stroke="none" />
+    </g>
+    <g id="crown-piece">
+      <path d="M33 81L41 46 79 72 120 37 128 82Z" fill="#d47423" />
+      <path d="M28 89L14 39 53 61 80 20 107 61 146 39 132 89Z" fill="url(#metal)" />
+      <path d="M26 55L32 75 47 70M68 48L79 32M120 63L134 55" stroke="#fff7b5" fill="none" />
+      <g fill="url(#metal)">
+        <circle cx="14" cy="37" r="8" /><circle cx="80" cy="17" r="10" /><circle cx="146" cy="37" r="8" />
+        <path d="M24 89Q24 82 31 81Q80 74 129 81Q136 82 136 89V99Q136 106 128 105Q80 98 32 105Q24 106 24 99Z" />
+      </g>
+      <path d="M34 88L57 86M103 86L124 88" stroke="#fff8af" />
+      <path d="M60 80L80 54 100 80 80 105Z" fill="#fff2a2" stroke-width="3.5" />
+      <path d="M67 80L80 63 93 80 80 96Z" fill="#a166ec" stroke="#733383" stroke-width="3" />
+      <path d="M67 80L80 63V80Z" fill="#f9cdff" stroke="none" />
+      <path d="M80 96V80H93Z" fill="#7336b5" stroke="none" />
+      <path d="M37 94H49M111 94H123" stroke="#b96126" stroke-width="4" />
+      <path d="M76 16L79 13M11 36L13 34M143 36L145 34" stroke="white" stroke-width="3" />
+    </g>
+  </g>
+</g>
+    <g id="crown-item" stroke="#051a2f" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"><use xlink:href="#crown-piece" /></g>
+    <g id="mushroomCap">
+
+  <defs>
+    <linearGradient id="spores" x2=".13" y2="1">
+      <stop stop-color="#f2b8f2" /><stop offset=".5" stop-color="#d98fd9" /><stop offset=".86" stop-color="#b56cb5" /><stop offset="1" stop-color="#834591" />
+    </linearGradient>
+  </defs>
+  <g transform="rotate(5 80 60)" stroke="#051a2f" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <g id="mushroomCap-pin" transform="translate(16.5 24) scale(1.03)">
+      <path d="M22 36L2 2" stroke-width="11" />
+      <path d="M22 36L2 2" stroke="#fff3d4" />
+      <circle r="11.5" fill="#ff504a" />
+      <circle cx="-3.3" cy="-4.3" r="3.5" fill="white" stroke="none" />
+    </g>
+    <g id="mushroomCap-piece">
+      <path d="M94 26Q79 24 76 9Q94 7 98 22Q102 6 122 8Q117 30 94 26Z" fill="#62e5a1" stroke-width="4" />
+      <path d="M7 85C7 62 28 22 77 22C124 22 152 61 153 84Q155 104 129 106L31 106Q5 104 7 85Z" fill="url(#spores)" />
+      <path d="M11 94Q10 82 42 79Q80 75 123 80Q149 82 149 95Q144 110 126 107Q80 99 34 107Q15 110 11 94Z" fill="#ffdaae" stroke-width="4" />
+      <path d="M27 94L40 87M47 98L55 88M67 94L70 85M92 94L90 85M113 98L105 88M133 94L120 87" stroke="#d6908a" stroke-width="4" />
+      <g fill="#fff6e6" stroke="none">
+        <ellipse cx="37" cy="57" rx="10" ry="15" transform="rotate(37 37 57)" />
+        <ellipse cx="85" cy="45" rx="18" ry="14" transform="rotate(9 85 45)" />
+        <ellipse cx="129" cy="62" rx="8" ry="12" transform="rotate(-38 129 62)" />
+        <circle cx="62" cy="66" r="5" /><circle cx="109" cy="64" r="4" />
+      </g>
+      <path d="M50 39Q57 34 65 33" stroke="#ffe1ff" fill="none" />
+    </g>
+  </g>
+</g>
+    <g id="mushroomCap-item" stroke="#051a2f" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"><use xlink:href="#mushroomCap-piece" /></g>
+    <g id="iceCrown">
+
+  <defs>
+    <linearGradient id="frost" x2="0" y2="1">
+      <stop stop-color="#e6f6ff" /><stop offset=".56" stop-color="#bfe6ff" /><stop offset="1" stop-color="#8cc4e8" />
+    </linearGradient>
+  </defs>
+  <g transform="rotate(5 80 60)" stroke="#051a2f" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <g id="iceCrown-pin" transform="translate(32.5 20) scale(1.02)">
+      <path d="M21 42L2 2" stroke-width="11" />
+      <path d="M21 42L2 2" stroke="#fff3d4" />
+      <circle r="11.5" fill="#ff504a" />
+      <circle cx="-3.3" cy="-4.3" r="3.5" fill="white" stroke="none" />
+    </g>
+    <g id="iceCrown-piece">
+      <path d="M30 92L8 45 16 30 39 46 41 42 57 35 60 49 63 29 80 6 97 29 100 49 103 34 121 19 121 46 144 30 152 45 130 92Z" fill="url(#frost)" />
+      <path d="M15 36L39 79 12 46ZM44 46L59 78 54 39ZM81 12L81 73 95 31ZM107 37L102 79 117 26ZM144 36L121 79 148 46Z" fill="#60abd9" stroke="none" />
+      <path d="M39 46L48 78M60 49L65 78M100 49L95 78M121 46L112 78" stroke="#285584" stroke-width="3.5" />
+      <path d="M69 42L68 31 76 21M34 54L25 46M134 50L130 54" stroke="white" fill="none" />
+      <path d="M24 84L39 71 58 78 80 64 102 78 121 71 136 84 132 106Q80 98 28 106Z" fill="url(#frost)" />
+      <path d="M32 87L40 81 54 86M106 86L120 81 128 87" fill="none" stroke="white" />
+      <path d="M57 85L80 58 103 85 80 109Z" fill="#45e7ef" stroke="#173352" stroke-width="4" />
+      <path d="M59 85H80V106ZM80 61V85H101Z" fill="#248fc7" stroke="none" />
+      <path d="M80 69L83 81 94 85 83 88 80 98 77 88 66 85 77 81Z" fill="white" stroke="none" />
+    </g>
+  </g>
+</g>
+    <g id="iceCrown-item" stroke="#051a2f" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"><use xlink:href="#iceCrown-piece" /></g>
+    <linearGradient id="logoGold" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffd84d" /><stop offset=".368" stop-color="#ffd84d" /><stop offset=".369" stop-color="#fff6e6" />
+    </linearGradient>
+    <linearGradient id="edge" x2="0" y2="1">
+      <stop stop-color="#5affdf" /><stop offset="1" stop-color="#0d9aab" />
+    </linearGradient>
+    <linearGradient id="strata" x2=".2" y2="1">
+      <stop stop-color="#106c82" /><stop offset="1" stop-color="#062840" />
+    </linearGradient>
+    <g id="quartz">
+      <path d="M0 0L-12-35 1-58 14-34Z" fill="#24f4d6" stroke="#092840" stroke-width="2.6" />
+      <path d="M-11-35L1-55 4-31Z" fill="#d9fff6" />
+      <path d="M-11-35L4-31 0-1Z" fill="#0cbbc0" />
+      <path d="M13-34L4-31 0-1Z" fill="#0e729a" />
+    </g>
+    <g id="cluster">
+      <use xlink:href="#quartz" transform="rotate(-39) scale(.58)" />
+      <use xlink:href="#quartz" transform="rotate(-12)" />
+      <use xlink:href="#quartz" transform="rotate(23) scale(.48)" />
+    </g>
+    <radialGradient id="halo">
+      <stop stop-color="#56ffde" stop-opacity=".4" /><stop offset=".68" stop-color="#04e6c8" stop-opacity=".13" /><stop offset="1" stop-color="#049cb9" stop-opacity="0" />
+    </radialGradient>
+    <g id="islet">
+      <path d="M-170 4L-142 38-94 45-80 60-40 55-3 70 30 53 76 55 99 41 137 36 171 4Z" fill="url(#strata)" stroke="#041a31" stroke-width="5" />
+      <path d="M-158 15L-141 36-95 43-119 26ZM-82 28L-77 57-42 53-59 33ZM-24 25L-2 67 28 51 34 31ZM75 53L97 40 108 24Z" fill="#051e38" opacity=".79" />
+      <path d="M-155-8L-112-20-33-23 79-23 148-16 174 0 141 23 68 25 43 33-64 30-144 21-178 2Z" fill="#117381" stroke="#041a31" stroke-width="5" />
+      <path d="M-176 1L-138-19-75-24 66-26 139-19 174-1 132 12 59 13 35 18-64 16-135 10Z" fill="url(#edge)" stroke="#082538" stroke-width="4" />
+      <path d="M-166 1L-135-16-47-20-119-11-144 1ZM61-23L139-16 167-1 131-9Z" fill="#c2fff1" />
+      <path d="M-138 12L-63 18 35 20 58 15 131 14" fill="none" stroke="#65ffe6" stroke-width="3" />
+      <path d="M-85 21L-63 22-72 26-88 24M40 26L62 18 81 18 67 23Z" fill="#063954" />
+      <ellipse cy="-3" rx="91" ry="10" fill="#084f62" opacity=".65" />
+      <use xlink:href="#cluster" transform="translate(-133 -6) scale(.8)" />
+      <use xlink:href="#cluster" transform="translate(130 -6) scale(-.64 .64)" />
+      <path d="M-123 54L-103 58-117 70ZM123 54L136 49 134 61Z" fill="#20708a" />
+    </g>
+    <linearGradient id="tile" x2="0" y2="1"><stop stop-color="#14445b" /><stop offset=".65" stop-color="#09263f" /><stop offset="1" stop-color="#061b32" /></linearGradient>
+    <linearGradient id="selected" x2="0" y2="1"><stop stop-color="#137372" /><stop offset=".75" stop-color="#093849" /><stop offset="1" stop-color="#07283e" /></linearGradient>
+    <g id="hatTab" fill="#09253a"><path d="M-23 5Q-23-15-4-15Q14-15 15 4H-7V11H-23ZM-3 8H15L24 14H-3Z" /><path d="M-3-14Q-11-11-11 0" fill="none" stroke="#ffcc4a" stroke-width="3" /></g>
+    <g id="paintTab" fill="#fff6e6"><path d="M0-19C29-19 25 8 9 5Q1 4 5 12C8 24-19 20-20 2Q-21-16 0-19Z" /><g fill="#061b32"><circle cx="-11" cy="3" r="3.5" /><circle cx="-7" cy="-7" r="3.5" /><circle cx="3" cy="-11" r="3.5" /><circle cx="12" cy="-5" r="3.5" /></g></g>
+    <path id="tick" d="M-10 0L-3 7 11-8" stroke="#06293d" stroke-width="5" fill="none" />
+  </defs>
+    <defs>
+    <radialGradient id="space" cx=".5" cy=".32" r=".6" gradientTransform="translate(0 .16) scale(1 .5)">
+      <stop stop-color="#0e8292" /><stop offset=".45" stop-color="#07506a" /><stop offset=".85" stop-color="#062840" /><stop offset="1" stop-color="#022135" />
+    </radialGradient>
+    <linearGradient id="horizon" x2="0" y2="1">
+      <stop stop-color="#103854" /><stop offset=".35" stop-color="#08273e" /><stop offset="1" stop-color="#05182f" />
+    </linearGradient>
+    <linearGradient id="world" x2=".5" y2="1">
+      <stop stop-color="#3d9eac" /><stop offset=".5" stop-color="#236280" /><stop offset="1" stop-color="#102e54" />
+    </linearGradient>
+
+    <path id="spark" d="M0-18Q2-2 14 0Q2 2 0 18Q-2 2-14 0Q-2-2 0-18Z" />
+    <g id="stars" fill="#96e6ed">
+      <circle cx="17" cy="141" r="2" /><circle cx="120" cy="176" r="2.5" /><circle cx="104" cy="255" r="2" />
+      <circle cx="171" cy="302" r="2" /><circle cx="28" cy="378" r="3" /><circle cx="178" cy="390" r="2" />
+      <circle cx="182" cy="524" r="3" /><circle cx="78" cy="553" r="2.5" /><circle cx="214" cy="224" r="2.5" />
+      <circle cx="224" cy="124" r="1.5" /><circle cx="381" cy="15" r="2" /><circle cx="269" cy="270" r="1.5" />
+      <circle cx="129" cy="448" r="2" /><path d="M58 214l4 5-4 5-4-5Z" />
+    </g>
+  </defs>
+  <rect x="-2" y="3" width="212" height="283" rx="33" fill="#03152b" stroke="none" stroke-width="3" />
+    <rect x="0" y="0" width="208" height="278" rx="30" fill="url(#tile)" stroke="#33818b" stroke-width="3" />
+    <ellipse cx="104" cy="137" rx="63" ry="8" fill="#031831" opacity=".48" />
+    </svg>

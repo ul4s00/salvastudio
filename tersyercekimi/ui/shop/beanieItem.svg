@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120">
+  <title>Bere</title>
+  <defs>
+    <linearGradient id="knit" x2="0" y2="1">
+      <stop stop-color="#d4b5ff"/><stop offset=".52" stop-color="#9963ed"/><stop offset="1" stop-color="#5435a0"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(5 80 60)" stroke="#051a2f" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    
+    <g id="hat">
+      <path d="M62 35Q50 34 51 23Q47 14 58 12Q64 3 74 9Q85 6 88 17Q96 27 85 35Z" fill="#ffb339"/>
+      <path d="M59 21Q61 14 68 15" stroke="#fff6bd" fill="none"/>
+      <path d="M23 86Q23 50 53 35Q64 30 78 31Q130 31 137 84Z" fill="url(#knit)"/>
+      <path d="M61 37Q47 50 46 72M76 35Q68 50 70 67M89 36Q99 48 99 67M105 42Q119 54 121 72" fill="none" stroke="#7645bc" stroke-width="3.5"/>
+      <path d="M32 64L40 58 50 65 60 56 70 64 80 55 90 64 100 56 110 65 120 58 127 65" fill="none" stroke="#ffefce" stroke-width="5.5"/>
+      <path d="M17 83Q17 74 26 73Q80 66 134 73Q143 74 143 83V99Q143 108 134 106Q80 99 26 106Q17 108 17 99Z" fill="url(#knit)"/>
+      <path d="M29 86V96M40 85V95M51 84V94M62 83V93M73 83V93M84 83V93M95 84V94M131 86V96" stroke="#583696" stroke-width="4.5"/>
+      <rect x="102" y="77" width="22" height="23" rx="5" fill="#ffad38" stroke-width="3"/>
+      <path d="M108 91L113 86 118 91" fill="none" stroke="#fffbde" stroke-width="3.5"/>
+      <path d="M40 50L46 45M26 81L44 79" stroke="#e9d4ff" stroke-width="4"/>
+    </g>
+  </g>
+</svg>

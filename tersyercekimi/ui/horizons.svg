@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="640" viewBox="0 0 2880 1280">
+  <defs>
+    <linearGradient id="a" x2="0" y2="1"><stop stop-color="#041936"/><stop offset=".52" stop-color="#00869a"/><stop offset=".86" stop-color="#30f5db"/><stop offset="1" stop-color="#0599ac"/></linearGradient>
+    <linearGradient id="b" x2="0" y2="1"><stop stop-color="#110d39"/><stop offset=".54" stop-color="#7334ba"/><stop offset=".88" stop-color="#dd91ff"/><stop offset="1" stop-color="#773eca"/></linearGradient>
+    <linearGradient id="c" x2="0" y2="1"><stop stop-color="#061d32"/><stop offset=".55" stop-color="#156959"/><stop offset=".9" stop-color="#b9ec74"/><stop offset="1" stop-color="#418745"/></linearGradient>
+    <linearGradient id="d" x2="0" y2="1"><stop stop-color="#0a1641"/><stop offset=".58" stop-color="#177ac9"/><stop offset=".89" stop-color="#a5faff"/><stop offset="1" stop-color="#4d92f2"/></linearGradient>
+    <g id="gem">
+      <path d="M0 0L-29-101 4-152 37-94Z"/>
+      <path d="M-28-101L4-151 12-84Z" fill="white" opacity=".76"/>
+      <path d="M-29-101L12-84 0 0Z" fill="#1577b6" opacity=".54"/>
+      <path d="M12-84L37-94 0 0Z" fill="#172455" opacity=".63"/>
+    </g>
+    <g id="sky">
+      <path fill="#021730" opacity=".3" d="M0 354L77 507 129 873 153 851 181 944 224 1040 305 1280H0ZM720 294L640 535 580 836 554 795 511 902 485 1120 375 1280H720Z"/>
+      <path fill="#021730" opacity=".55" d="M0 131L36 413 69 363 119 524 113 883 70 815 83 1082 166 1173 204 1280H0ZM720 160L671 331 654 289 620 508 635 714 584 580 566 623 583 850 633 819 608 1104 524 1199 481 1280H720Z"/>
+      <path d="M543 133A34 34 0 1 0 583 180Q525 191 543 133Z"/>
+      <g fill="#e4ffff"><path d="M107 167l5 6-5 6-5-6ZM636 196l4 5-4 5-4-5ZM359 135l4 5-4 5-4-5ZM595 697l5 7-5 7-5-7ZM122 787l3 5-3 5-3-5Z"/>
+        <circle cx="470" cy="248" r="2.5"/><circle cx="169" cy="461" r="2"/><circle cx="307" cy="879" r="2"/><circle cx="477" cy="1151" r="2.5"/></g>
+      <use xlink:href="#gem" transform="translate(76 1200) rotate(-19)"/>
+      <use xlink:href="#gem" transform="translate(79 1201) rotate(26) scale(.63)"/>
+      <use xlink:href="#gem" transform="translate(610 1234) rotate(-37) scale(.79)"/>
+      <use xlink:href="#gem" transform="translate(607 1249) rotate(14) scale(1.15)"/>
+      <use xlink:href="#gem" transform="translate(610 1241) rotate(48) scale(.68)"/>
+      <path fill="#041735" d="M0 1132L86 1175 126 1148 249 1245 274 1233 331 1267 422 1251 510 1211 543 1225 693 1149 720 1156V1280H0Z"/>
+    </g>
+  </defs>
+  <rect width="720" height="1280" fill="url(#a)"/><use xlink:href="#sky" fill="#62ffeb"/>
+  <rect x="720" width="720" height="1280" fill="url(#b)"/><use xlink:href="#sky" fill="#ff9bff" x="720"/>
+  <rect x="1440" width="720" height="1280" fill="url(#c)"/><use xlink:href="#sky" fill="#fc90c0" x="1440"/>
+  <rect x="2160" width="720" height="1280" fill="url(#d)"/><use xlink:href="#sky" fill="#c4fcff" x="2160"/>
+</svg>

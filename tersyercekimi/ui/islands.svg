@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1800" height="960" viewBox="0 0 1200 640">
+  <title>Her sırada bir gezegen, beş bölüm ve yörünge adacığı</title>
+  <defs>
+    <g id="base" stroke-linejoin="round">
+      <path d="M-94-9L-70-29-32-32 26-27 57-35 95-10 70 17 24 25 4 45-52 25-80 19Z" stroke="#051b34" stroke-width="4"/>
+      <path fill="#160e36" opacity=".55" d="M-93-9L-20-13 94-10 69 17 24 25 4 44-52 25-80 19Z"/>
+      <path fill="#180e35" opacity=".48" d="M-76 14L-43 5-26 14-3 8 22 22 62 0 87-4 69 17 25 24 4 44-52 25Z"/>
+      <path fill="#fff" opacity=".23" d="M-91-9L-55-12-73 11ZM38 21L60-2 70 15Z"/>
+      <path d="M-93-9L-69-28-32-31 26-26 57-34 94-10 59-6-14-9-36-2Z"/>
+      <path fill="#fff5ad" opacity=".46" d="M-93-9L-69-28-32-31 18-26-41-20-57-10-29-7-36-2ZM12-18L57-34 94-10 58-20Z"/>
+      <path fill="#fff" opacity=".69" d="M-93-9L-68-28-32-31-66-24ZM20-24L57-34 71-24 56-30Z"/>
+    </g>
+    <g id="ridge">
+      <path d="M-95 0L-69-21-44-24-29-37-13-32 4-73 23-38 34-48 60-18 75-21 95 0 57 18-43 18Z" stroke="#061c33" stroke-width="4" stroke-linejoin="round"/>
+      <path fill="#2f163f" opacity=".56" d="M-93 0L-45-23-29-36-12-31 4-70 23-37 34-46 59-17 75-20 94 0 55 14-43 15Z"/>
+      <path d="M-93 0L-25-18 8-15 34-9 77-6 93 0 52 16-53 15Z"/>
+      <path fill="#fff4c0" opacity=".36" d="M5-68L-4-23-16-15ZM35-44L32-18 19-17ZM-91 0L-25-18 18-13-36-10Z"/>
+      <rect x="-68" y="14" width="136" height="14" rx="7" fill="#15304c" stroke="#07152a" stroke-width="3"/>
+      <path d="M-58 20H-36M-10 20H10M36 20H58" stroke="#ffda44" stroke-linecap="round" stroke-width="4"/>
+    </g>
+    <g id="split" stroke-linejoin="round">
+      <path d="M-95-24L-73-45-16-56 1-47-18-31-9-28-58 4-87-5Z M-46-7L1-30-5-33 23-52 62-43 94-19 69 15 15 35-31 17Z" stroke="#051b34" stroke-width="4"/>
+      <path fill="#171039" opacity=".54" d="M-94-24L-55-19-11-28-58 3-86-6ZM-45-7L57-16 93-19 68 15 15 34-30 17Z"/>
+      <path fill="#110d29" opacity=".46" d="M-57-18L-11-28-57 3ZM-31 17L0 0 14 15 66-14 56 17 15 34Z"/>
+      <path fill="#fff" opacity=".4" d="M-94-24L-72-44-16-55-46-36ZM-45-7L3-29 39-31Z"/>
+      <path fill="#ffdc4c" d="M22-73L-11-44 1-44-28-17 15-48 3-49Z"/>
+    </g>
+    <g id="shard">
+      <path d="M0 0L-14-40 4-70 19-41Z" stroke="#091935" stroke-width="3"/>
+      <path d="M-13-40L4-68 6-34Z" fill="#fff" opacity=".77"/>
+      <path d="M-13-40L6-34 0 0Z" fill="#155697" opacity=".42"/>
+      <path d="M6-34L18-41 0 0Z" fill="#111c61" opacity=".67"/>
+    </g>
+    <g id="gems">
+      <use xlink:href="#shard" transform="rotate(-29) scale(.64)"/>
+      <use xlink:href="#shard"/>
+      <use xlink:href="#shard" transform="rotate(36) scale(.72)"/>
+    </g>
+    <g id="cap">
+      <path fill="#ffdfad" d="M-13 0L-9-39H9L14 0Z" stroke="#341839" stroke-width="3"/>
+      <path fill="#fa4984" d="M-42-34C-32-90 32-90 42-34Q0-20-42-34" stroke="#291837" stroke-width="3"/>
+      <ellipse cy="-34" rx="38" ry="5" fill="#9d235e"/>
+      <g fill="#fff4d5"><circle cx="-18" cy="-51" r="6"/><circle cy="-64" r="5"/><circle cx="20" cy="-48" r="8"/></g>
+    </g>
+    <g id="arch">
+      <path d="M-79-19L-62-57-43-76 2-87 29-79 48-51 51-22 27-20 23-45 7-58-23-56-42-20Z" stroke="#381e34" stroke-width="4"/>
+      <path fill="#b34626" d="M-68-21L-44-50-20-65 11-65 32-50 40-21H27L22-45 7-58-23-56-42-20Z"/>
+      <path fill="#ffd670" d="M-72-38L-42-76 2-86 26-78-23-72-48-54Z"/>
+      <use xlink:href="#gems" fill="#4affdd" transform="translate(61 -14) scale(.73)"/>
+    </g>
+    <g id="engine" stroke="#0a1b32" stroke-width="4">
+      <rect x="-30" y="-59" width="60" height="40" rx="9" fill="#394563"/>
+      <rect x="-40" y="-74" width="79" height="46" rx="18" fill="#ff9221"/>
+      <path d="M-35-61H0" stroke="#ffe194" stroke-linecap="round" stroke-width="7"/>
+      <ellipse cx="23" cy="-51" rx="21" ry="24" fill="#fcf0d6"/>
+      <ellipse cx="25" cy="-51" rx="12" ry="15" fill="#305574"/>
+      <path d="M-42-41H-19" stroke="#c74a10" stroke-width="8"/>
+    </g>
+    <g id="wing" stroke="#071832" stroke-width="4">
+      <path fill="#fff6d5" d="M-44-19L-29-72 18-92 8-51 44-20Z"/>
+      <path fill="#ff9027" d="M-29-72L18-92 13-73-34-54Z"/>
+    </g>
+    <g id="dish" stroke="#071832" stroke-width="4">
+      <path fill="#ffb231" d="M-18-18L-7-55H7L18-18Z"/>
+      <path fill="#fff6d5" d="M-45-48Q22-16 30-91Z"/>
+      <path d="M-4-62L-19-85"/><circle cx="-19" cy="-85" r="8" fill="#ff8624"/>
+    </g>
+    <g id="glass" stroke="#071832" stroke-width="4">
+      <path fill="#fff5d5" d="M-43-20C-40-106 38-106 43-20Z"/>
+      <path fill="#146489" d="M-30-31Q-24-88 18-60L26-31Z"/>
+      <path stroke="#98f6fd" stroke-width="6" stroke-linecap="round" d="M-15-46L-6-55"/>
+    </g>
+    <g id="set">
+      <use xlink:href="#base"/>
+      <use xlink:href="#base" x="200"/>
+      <use xlink:href="#ridge" x="400"/>
+      <use xlink:href="#split" x="600"/>
+      <use xlink:href="#base" x="800"/>
+      <use xlink:href="#base" x="1000" transform="translate(0 4)"/>
+      <path d="M731-89Q733-73 744-71Q733-70 731-54Q729-69 718-71Q729-73 731-89" fill="#fff998"/>
+    </g>
+  </defs>
+  <g transform="translate(100 103)" fill="#ff9b2d">
+    <use xlink:href="#set"/><use xlink:href="#arch" x="200"/><use xlink:href="#engine" x="770"/>
+    <g fill="#4affe0"><use xlink:href="#gems" transform="translate(349 -14) scale(.54)"/><use xlink:href="#gems" x="1000" y="-15"/></g>
+  </g>
+  <g transform="translate(100 263)" fill="#b780ff">
+    <use xlink:href="#set"/><use xlink:href="#wing" x="770"/>
+    <g fill="#eb6bff"><use xlink:href="#gems" x="218" y="-18"/><use xlink:href="#shard" transform="translate(355 -17) rotate(-21)"/>
+      <use xlink:href="#gems" x="1000" y="-16"/><use xlink:href="#shard" transform="translate(-55 -20) scale(.62)"/></g>
+  </g>
+  <g transform="translate(100 423)" fill="#97d731">
+    <use xlink:href="#set"/><use xlink:href="#dish" x="770"/>
+    <use xlink:href="#cap" transform="translate(222 -19) rotate(8)"/><use xlink:href="#cap" transform="translate(166 -16) scale(.58)"/>
+    <use xlink:href="#cap" transform="translate(352 -22) rotate(-16) scale(.69)"/>
+    <use xlink:href="#cap" x="1000" y="-12"/><use xlink:href="#cap" transform="translate(56 -25) scale(.55)"/>
+  </g>
+  <g transform="translate(100 583)" fill="#79dafe">
+    <use xlink:href="#set"/><use xlink:href="#glass" x="770"/>
+    <g fill="#c9faff"><use xlink:href="#gems" x="188" y="-17"/><use xlink:href="#shard" x="1000" y="-12"/>
+      <use xlink:href="#gems" transform="translate(-52 -26) scale(.55)"/>
+      <path id="frost" d="M-87-6L-64 36-55 5-42 43-34-5ZM44-5L55 37 62 10 69 19 81-7Z"/>
+      <use xlink:href="#frost" x="200"/><use xlink:href="#frost" x="800"/><use xlink:href="#frost" x="1000"/>
+    </g>
+  </g>
+</svg>

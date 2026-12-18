@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="1280">
+  <defs>
+    <radialGradient id="sky" r=".68"><stop stop-color="#102959"/><stop offset="1" stop-color="#071636"/></radialGradient>
+    <path id="star" d="M0-10Q1-1 8 0Q1 1 0 10Q-1 1-8 0Q-1-1 0-10" fill="#fff6ce"/>
+    <g id="dots" fill="#8cfaff">
+      <circle cx="59" cy="121" r="2"/><circle cx="245" cy="65" r="2"/><circle cx="334" cy="14" r="2"/>
+      <circle cx="37" cy="53" r="1.4"/><circle cx="91" cy="224" r="2"/><circle cx="195" cy="187" r="1.4"/>
+      <path d="M312 198l4 5-4 5-4-5Z"/>
+    </g>
+    <g id="row"><use xlink:href="#dots"/><use xlink:href="#dots" transform="translate(720 220) rotate(180)"/></g>
+  </defs>
+  <rect width="720" height="1280" fill="url(#sky)"/>
+  <path fill="#203683" opacity=".58" d="M0 208Q168 146 568 48Q153 170 0 259ZM0 848Q514 442 720 471V519Q508 475 0 858ZM234 1280Q514 1194 720 1037V1090Q528 1220 234 1280"/>
+  <use xlink:href="#row" y="112"/><use xlink:href="#row" x="-19" y="376"/>
+  <use xlink:href="#row" x="44" y="648"/><use xlink:href="#row" x="-69" y="844"/><use xlink:href="#row" y="1056"/>
+  <use xlink:href="#star" x="109" y="172"/><use xlink:href="#star" x="668" y="139"/>
+  <use xlink:href="#star" x="393" y="472"/><use xlink:href="#star" x="83" y="706"/>
+  <use xlink:href="#star" x="558" y="983"/><use xlink:href="#star" x="400" y="1213"/>
+</svg>

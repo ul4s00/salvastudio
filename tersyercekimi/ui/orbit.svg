@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="660" height="430" viewBox="-330 -215 660 430">
+  <defs>
+    <radialGradient id="light">
+      <stop stop-color="#fffbbc"/><stop offset=".34" stop-color="#ffdc45" stop-opacity=".47"/><stop offset="1" stop-color="#ffb926" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="star" x2="0" y2="1">
+      <stop stop-color="#fff8a5"/><stop offset=".47" stop-color="#ffeb44"/><stop offset="1" stop-color="#ffac15"/>
+    </linearGradient>
+    <g id="burst">
+      <circle r="87" fill="url(#light)"/>
+      <path d="M0-40 13-14 42-11 21 10 26 39 0 25-26 39-21 10-42-11-13-14Z" fill="#ff921d" stroke="#ff921d" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M0-44 13-18 42-15 21 6 26 35 0 21-26 35-21 6-42-15-13-18Z" fill="url(#star)" stroke="#fff58d" stroke-width="5" stroke-linejoin="round"/>
+      <path fill="#fff" d="M0-42-9-12-40-14-13-18Z"/>
+    </g>
+    <path id="shine" fill="#fffde4" d="M0-20Q2-2 14 0 2 2 0 20-2 2-14 0-2-2 0-20"/>
+  </defs>
+  <g transform="rotate(-23)" fill="none" stroke="#a6fff0">
+    <ellipse rx="268" ry="83" stroke-width="3" opacity=".46"/>
+    <ellipse rx="296" ry="98" stroke-width="3" stroke-dasharray="14 22" opacity=".5"/>
+    <path d="M-246 33Q-206 84-34 82M246-33Q206-84 34-82" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <use xlink:href="#burst" transform="translate(-233 102) rotate(-17) scale(.89)"/>
+  <use xlink:href="#burst" transform="translate(227 -100) rotate(16) scale(1.07)"/>
+  <use xlink:href="#burst" transform="translate(154 98) rotate(9) scale(.65)"/>
+  <use xlink:href="#shine" x="-190" y="-84"/>
+  <use xlink:href="#shine" x="-147" y="154"/>
+  <use xlink:href="#shine" x="226" y="39"/>
+  <use xlink:href="#shine" transform="translate(185 -147) scale(.56)"/>
+  <use xlink:href="#shine" transform="translate(-277 55) scale(.5)"/>
+</svg>

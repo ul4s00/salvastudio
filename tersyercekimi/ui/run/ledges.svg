@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="512" viewBox="0 0 1024 512">
+  <defs>
+    <linearGradient id="cliff" x1=".5" y1="0" x2=".5" y2="1">
+      <stop stop-color="#003b56"/><stop offset="1" stop-color="#006f80"/>
+    </linearGradient>
+    <radialGradient id="pool">
+      <stop stop-color="#028b93"/><stop offset="1" stop-color="#00768a" stop-opacity="0"/>
+    </radialGradient>
+    <g id="prism">
+      <path fill="#00a8a7" d="M0 0L-3 -33 7 -50 18 -35 14 -2Z"/>
+      <path fill="#007786" d="M14 -2L18 -35 6 -29 5 0Z"/>
+      <path fill="#00dcc5" d="M-3 -33L7 -50 18 -35 6 -29Z"/>
+      <path fill="#76ffe3" d="M7 -50L18 -35 6 -29Z"/>
+      <path fill="#5af7e1" d="M5 0L6 -29 -3 -33 7 -30Z"/>
+    </g>
+    <g id="geode">
+      <use xlink:href="#prism" transform="translate(-16 -2) rotate(-30) scale(.64)"/>
+      <use xlink:href="#prism" transform="rotate(4)"/>
+      <use xlink:href="#prism" transform="translate(17 2) rotate(27) scale(.54)"/>
+      <path fill="#068990" d="M-31 0L-15 -4 15 -2 33 2 25 6 -29 5Z"/>
+    </g>
+  </defs>
+  <use xlink:href="#geode" transform="translate(48 270) rotate(12)"/>
+  <use xlink:href="#geode" transform="translate(664 365) rotate(-12) scale(-1 1)"/>
+  <use xlink:href="#geode" transform="translate(894 312) rotate(-12) scale(.76)"/>
+  <path fill="url(#cliff)" d="M0 258L83 277 119 283 138 318 207 335 247 351 331 362 425 337 470 282 540 276 596 288 648 303 678 260 720 242 784 250 834 285 857 321 939 307 970 276 1024 258V512H0Z"/>
+  <path fill="#003e59" d="M0 512L304 420 440 387 518 348 572 338 595 311 657 301 678 260 720 242 775 249 803 294 857 321 932 305 970 276 1024 258V512Z" opacity=".36"/>
+  <path fill="#00435b" d="M0 258L119 283 138 318 247 351 331 362 518 395 570 378 594 353 649 344 739 324 781 350 832 353 893 336 970 276 1024 258V512H0Z"/>
+  <ellipse fill="url(#pool)" cx="512" cy="508" rx="512" ry="232"/>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 120 80">
+  <title>Robotun küçük uzay gemisi</title>
+  <defs>
+    <linearGradient id="hull" x2="0" y2="1">
+      <stop stop-color="#fffef4"/><stop offset=".6" stop-color="#fff2d6"/><stop offset="1" stop-color="#b6dfda"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".15" y2="1">
+      <stop stop-color="#194358"/><stop offset="1" stop-color="#071a32"/>
+    </linearGradient>
+    <linearGradient id="fin" x2="0" y2="1">
+      <stop stop-color="#ffc85a"/><stop offset="1" stop-color="#ff9822"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#082337" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <!-- kanatçıklar -->
+    <path d="M32 27 20 9Q18 5 23 6L46 23Z" fill="url(#fin)"/>
+    <path d="M32 53 20 71Q18 75 23 74L46 57Z" fill="url(#fin)"/>
+    <!-- egzoz -->
+    <path d="M22 31 13 29Q9 40 13 51L22 49Z" fill="#4a7384"/>
+    <!-- gövde -->
+    <path d="M21 40C21 25 44 21 70 22 92 24 107 32 112 40 107 48 92 56 70 58 44 59 21 55 21 40Z" fill="url(#hull)"/>
+    <!-- burun -->
+    <path d="M95 27C103 31 109 36 112 40 109 44 103 49 95 53 99 45 99 35 95 27Z" fill="url(#fin)"/>
+    <!-- turkuaz şerit -->
+    <path d="M36 24Q32 40 36 56" fill="none" stroke="#5ff2d6" stroke-width="4"/>
+    <!-- pencere -->
+    <circle cx="70" cy="40" r="12" fill="#ffa532"/>
+    <circle cx="70" cy="40" r="8.5" fill="url(#glass)"/>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M38 28Q54 23 70 24" stroke="#fff" stroke-width="2.4"/>
+    <path d="M65 35Q67 32 71 32" stroke="#88fff0" stroke-width="1.8"/>
+    <!-- küçük çatlak: çakılma izi -->
+    <path d="M50 47 53 50 50 52 54 55" stroke="#082337" stroke-width="1.4" stroke-linejoin="round"/>
+  </g>
+</svg>

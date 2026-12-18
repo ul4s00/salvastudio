@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="192" viewBox="0 0 80 96">
+  <title>Haritadaki robot</title>
+  <defs>
+    <linearGradient id="ivory" x2=".16" y2="1">
+      <stop stop-color="#fffef3" />
+      <stop offset=".76" stop-color="#ffefcf" />
+      <stop offset="1" stop-color="#b9d3cf" />
+    </linearGradient>
+    <linearGradient id="screen" x2=".3" y2="1">
+      <stop stop-color="#17344d" />
+      <stop offset="1" stop-color="#041229" />
+    </linearGradient>
+  </defs>
+  <g stroke="#051a2f" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M34 64L24 80M46 64L56 80" stroke-width="9"/>
+    <path d="M34 64L24 80M46 64L56 80" stroke="#42627a" stroke-width="4"/>
+    <rect x="13" y="76" width="20" height="14" rx="4" fill="url(#ivory)"/>
+    <rect x="47" y="76" width="20" height="14" rx="4" fill="url(#ivory)"/>
+    <path d="M15 87H31M49 87H65" stroke="#ff9932" stroke-width="4"/>
+    <path d="M25 54L34 72H50L56 54" fill="#3a536e" />
+    <path d="M34 61H51L47 69H37Z" fill="#ffad38" />
+    <path d="M40 64H45" stroke="#fff4bf" />
+    <path d="M32 58L19 65 13 61M53 61L61 65 69 60" fill="none" stroke-width="7" />
+    <rect x="6" y="55" width="15" height="14" rx="5" fill="url(#ivory)" transform="rotate(25 13 62)" />
+    <rect x="61" y="54" width="14" height="13" rx="5" fill="#ffe2b7" transform="rotate(-32 68 60)" />
+    <g transform="rotate(0 42 37)">
+      <path d="M33 24L26 11" stroke-width="5" />
+      <path d="M33 24L26 11" stroke="#fff3d4" />
+      <circle cx="25" cy="10" r="5.3" fill="#ff504a" />
+      <circle cx="23.5" cy="8" r="1.6" fill="white" stroke="none" />
+      <rect x="11" y="19" width="58" height="41" rx="11" fill="#8eabb4" />
+      <rect x="18" y="19" width="51" height="41" rx="10" fill="url(#ivory)" stroke-width="1.4" />
+      <path d="M26 23H46" stroke="white" />
+      <rect x="8" y="31" width="10" height="17" rx="4" fill="#ff9932" />
+      <path d="M12 36V42" stroke="#ffe792" />
+      <rect x="24" y="26" width="42" height="28" rx="8" fill="url(#screen)" stroke-width="1.5" />
+      <path d="M27 36Q27 29 33 29H44L35 36Z" fill="#477087" stroke="none" opacity=".56" />
+      <path d="M38 36V44M55 36V44" stroke="#62ffe6" stroke-width="6.4" />
+      <path d="M38 35.5V37M55 35.5V37" stroke="#e4fffd" stroke-width="3.5" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="704" height="64" viewBox="0 0 704 64">
+  <defs>
+    <path id="speaker" d="M6 24Q6 21 10 21H17L30 10Q35 6 35 13V51Q35 58 30 54L17 43H10Q6 43 6 40Z"/>
+  </defs>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g fill="#ffd84d">
+      <path d="M17 15H6Q6 36 24 36M47 15H58Q58 36 40 36M32 41V52" fill="none" stroke="#ffa62b" stroke-width="6"/>
+      <path d="M14 7H50Q50 44 32 44T14 7M23 49H41L47 57H17Z"/>
+      <path d="M18 12H22L23 25Q18 23 18 12" fill="#fffbae"/>
+    </g>
+    <g fill="#fff6e6">
+      <use xlink:href="#speaker" x="64"/><use xlink:href="#speaker" x="128"/>
+      <path d="M107 23Q114 32 107 41M114 15Q128 32 114 49M171 25L185 39M171 39L185 25" stroke="#fff6e6" stroke-width="5" fill="none"/>
+    </g>
+    <g fill="#09253a" stroke="#09253a" stroke-width="6">
+      <path d="M209 11Q209 8 213 10L246 30Q249 32 246 34L213 55Q209 57 209 53Z"/>
+      <path d="M268 27A21 21 0 1 1 271 45M267 11V28H284" stroke-width="8" fill="none"/>
+    </g>
+    <path d="M328 30 352 9 376 30H370V54H358V38H346V54H334V30Z" fill="#fff6e6" stroke="#fff6e6" stroke-width="4"/>
+    <path d="M400 24Q394 6 412 5T425 24M407 55 394 38Q392 29 400 32L407 38V20Q407 11 416 16L417 31Q421 24 426 30 431 25 435 33 445 30 440 48L436 57H410Z" stroke="#5ff2d6" fill="none" stroke-width="4"/>
+    <path d="M480 7 488 23 506 25 493 38 496 56 480 47 464 56 467 38 454 25 472 23Z" fill="#ffd84d" stroke="#ffbe25" stroke-width="4"/>
+  </g>
+  <defs>
+    <g id="phone">
+      <rect x="20" y="10" width="24" height="44" rx="5"/>
+      <path d="M30 46H34"/>
+    </g>
+    <clipPath id="phoneCut">
+      <path d="M0 8V64H56ZM8 0H64V56Z"/>
+    </clipPath>
+  </defs>
+  <g fill="#fff6e6" id="pause" transform="translate(512 0)">
+    <rect x="13" y="9" width="14" height="46" rx="5"/>
+    <rect x="37" y="9" width="14" height="46" rx="5"/>
+  </g>
+  <g fill="none" stroke="#fff6e6" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <g id="vibrate" transform="translate(576 0)">
+      <use xlink:href="#phone"/>
+      <path d="M13 20Q4 32 13 44M51 20Q60 32 51 44"/>
+    </g>
+    <g id="still" transform="translate(640 0)">
+      <use xlink:href="#phone" clip-path="url(#phoneCut)"/>
+      <path d="M10 10L54 54"/>
+    </g>
+  </g>
+</svg>
