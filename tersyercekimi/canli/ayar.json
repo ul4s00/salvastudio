@@ -1,7 +1,26 @@
 {
   "format": 1,
-  "notice": null,
+  "notice": {
+    "id": "dmyaqpmxy",
+    "title": {
+      "tr": "slm",
+      "en": "s"
+    },
+    "text": {
+      "tr": "slmmmm",
+      "en": "slmmmm"
+    }
+  },
   "quests": [],
   "questsOff": [],
-  "items": []
+  "items": [],
+  "streak": [
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    200
+  ]
 }
