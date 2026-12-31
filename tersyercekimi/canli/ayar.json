@@ -1,16 +1,6 @@
 {
   "format": 1,
-  "notice": {
-    "id": "dmyaqpmxy",
-    "title": {
-      "tr": "slm",
-      "en": "s"
-    },
-    "text": {
-      "tr": "slmmmm",
-      "en": "slmmmm"
-    }
-  },
+  "notice": null,
   "quests": [],
   "questsOff": [],
   "items": [],
