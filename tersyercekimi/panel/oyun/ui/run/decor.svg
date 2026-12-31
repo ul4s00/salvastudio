@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1536" height="224" viewBox="0 0 1536 224">
+  <title>Koşu tepelerinin ardındaki siluetler</title>
+  <defs>
+    <linearGradient id="sandRock" x2="0" y2="1">
+      <stop stop-color="#156479"/><stop offset="1" stop-color="#003850"/>
+    </linearGradient>
+    <linearGradient id="violetRock" x2=".2" y2="1">
+      <stop stop-color="#502887"/><stop offset="1" stop-color="#210f51"/>
+    </linearGradient>
+    <g id="amethyst">
+      <path fill="#6b42b4" d="M-14 0H15L11 62 0 87 -13 59Z"/>
+      <path fill="#9572cf" d="M-14 0H-5L-2 52 -13 59Z"/>
+      <path fill="#462482" d="M8 0H15L11 62 4 55Z"/>
+      <path fill="#a98cdf" d="M-13 59L-2 52 11 62 0 87Z"/>
+      <path fill="#8050bb" d="M-2 52L11 62 0 87Z"/>
+    </g>
+    <radialGradient id="sporeLight">
+      <stop stop-color="#83e8cd" stop-opacity=".57"/><stop offset="1" stop-color="#54d69c" stop-opacity="0"/>
+    </radialGradient>
+    <g id="cap">
+      <path fill="#145848" d="M-13 0Q-6 73 -31 143H28Q7 69 12 0Z"/>
+      <path fill="#409275" d="M-10 0Q-4 61 -16 105Q2 62 -1 0Z"/>
+      <ellipse cy="6" rx="66" ry="43" fill="url(#sporeLight)"/>
+      <path fill="#613e86" d="M-53 0C-45 -49 27 -68 53 -4Q51 11 -3 13T-53 0Z"/>
+      <path fill="#9767aa" d="M-49 -7C-35 -48 22 -58 46 -14Q4 -33 -49 -7Z"/>
+      <ellipse cy="2" rx="46" ry="7" fill="#87dbbc" transform="rotate(-3)"/>
+      <path fill="#bde9d9" d="M-35 1Q-4 -8 37 -2Q-4 -3 -35 1Z"/>
+      <g fill="#cbadd9">
+        <ellipse cx="-22" cy="-22" rx="7" ry="4" transform="rotate(-24 -22 -22)"/>
+        <ellipse cx="0" cy="-32" rx="8" ry="4"/><circle cx="22" cy="-21" r="4"/>
+      </g>
+    </g>
+    <g id="leaf">
+      <path fill="#227859" d="M0 0Q1 -32 39 -35Q35 3 0 0Z"/>
+      <path fill="#479d73" d="M0 0Q1 -32 39 -35Q17 -25 0 0Z"/>
+    </g>
+    <linearGradient id="blueIce" x2=".22" y2="1">
+      <stop stop-color="#4f9fc7"/><stop offset=".6" stop-color="#20558f"/><stop offset="1" stop-color="#0c2e62"/>
+    </linearGradient>
+  </defs>
+  <!-- Kumora -->
+  <g id="towers">
+    <path fill="url(#sandRock)" d="M10 222L20 173 40 157 44 128 54 120 57 82 49 73 53 55 61 48 51 34 55 15 90 9 117 17 121 37 108 49 112 72 101 82 105 126 121 153 125 100 118 91 122 73 150 68 161 79 159 100 151 107 156 163 177 190 183 222Z"/>
+    <path fill="#083e5b" d="M90 9L117 17 121 37 108 49 112 72 101 82 105 126 121 153 127 198 89 149 81 89 93 70 88 44 96 33ZM150 68L161 79 159 100 151 107 156 163 177 190 141 170 136 103 145 94Z"/>
+    <path fill="#438d95" d="M51 34L55 15 90 9 117 17 89 17 62 22ZM53 55L61 48 90 45 108 49 83 50ZM118 91L122 73 150 68 156 75 128 79Z"/>
+    <path fill="#237587" d="M49 73L84 67 112 72 101 82 78 77 57 82ZM44 128L54 120 79 116 105 126 73 123ZM125 100L138 96 159 100 151 107 125 106Z"/>
+  </g>
+  <g id="fossil" transform="translate(192)">
+    <path fill="url(#sandRock)" d="M9 222L21 164 48 130 98 120 144 133 158 170 178 182 184 222Z"/>
+    <path fill="#19576b" d="M137 180C174 141 176 78 142 43C101 2 28 28 21 93C16 150 68 183 113 149Z"/>
+    <path fill="#468e9b" d="M134 171C175 113 143 28 78 37C16 46 10 137 68 149C118 159 143 92 104 70C71 50 41 91 63 114C80 133 105 112 94 95C89 87 80 89 79 98Q75 88 85 85C107 80 118 119 89 132C43 151 14 79 65 56C129 28 174 127 107 166Z"/>
+    <path fill="#17576b" d="M60 44L72 61 66 62ZM94 34L91 57 86 56ZM126 49L111 68 106 63ZM150 85L124 90 123 82ZM154 118L123 111 125 105ZM138 151L114 131 119 128ZM48 82L67 87 64 91ZM51 120L64 110 67 115Z"/>
+    <path fill="#36788a" d="M21 164L53 139 82 147 102 139 127 156 98 153 76 162 55 152ZM130 174L156 165 178 182 162 178Z"/>
+  </g>
+  <!-- Kristalya -->
+  <g id="pendant" transform="translate(384)">
+    <use xlink:href="#amethyst" transform="translate(86 50) rotate(11) scale(.65)"/>
+    <use xlink:href="#amethyst" transform="translate(146 34) rotate(-12) scale(.59)"/>
+    <use xlink:href="#amethyst" transform="translate(114 42) rotate(-3) scale(1.24 1.27)"/>
+    <path fill="url(#violetRock)" d="M9 222L20 161 17 124 35 86 44 44 81 24 110 25 129 10 177 18 150 46 129 48 111 60 83 62 65 94 60 149 82 203 85 222Z"/>
+    <path fill="#311963" d="M37 167L47 93 71 49 105 40 142 36 177 18 150 46 129 48 111 60 83 62 65 94 60 149 82 203Z"/>
+    <path fill="#8555ba" d="M35 86L44 44 81 24 110 25 78 34 51 52ZM110 25L129 10 177 18 139 19 121 32Z"/>
+  </g>
+  <g id="chandelier" transform="translate(576)">
+    <use xlink:href="#amethyst" transform="translate(34 50) rotate(9) scale(.57 .76)"/>
+    <use xlink:href="#amethyst" transform="translate(54 58) rotate(-4) scale(.62 .47)"/>
+    <use xlink:href="#amethyst" transform="translate(79 57) rotate(2) scale(.86 1.2)"/>
+    <use xlink:href="#amethyst" transform="translate(104 44) rotate(-6) scale(.68 .87)"/>
+    <use xlink:href="#amethyst" transform="translate(124 50) rotate(-9) scale(.47 .6)"/>
+    <path fill="url(#violetRock)" d="M16 54L39 35 68 36 91 20 112 27 157 19 166 34 163 91 180 118 175 159 185 222H105L118 176 142 130 136 73 121 61 104 59 86 70 68 66 55 73Z"/>
+    <path fill="#30155e" d="M16 54L51 48 69 55 95 41 139 43 153 68 159 135 119 212 105 222 118 176 142 130 136 73 121 61 104 59 86 70 68 66 55 73Z"/>
+    <path fill="#7352a7" d="M16 54L39 35 68 36 91 20 112 27 157 19 142 31 96 30 76 44 43 42ZM166 34L163 91 180 118 155 95Z"/>
+  </g>
+  <!-- Mantaros -->
+  <g id="caps" transform="translate(768)">
+    <use xlink:href="#cap" transform="translate(104 62) rotate(-6) scale(1 1.08)"/>
+    <use xlink:href="#cap" transform="translate(52 112) rotate(-14) scale(.64 .72)"/>
+    <use xlink:href="#cap" transform="translate(154 137) rotate(14) scale(.48 .56)"/>
+    <use xlink:href="#leaf" transform="translate(91 170) scale(-.52 1.33)"/>
+    <use xlink:href="#leaf" transform="translate(86 182) scale(.54 .86)"/>
+    <path fill="#114336" d="M14 222Q25 179 58 174Q102 133 147 170L176 222Z"/>
+  </g>
+  <g id="vine" transform="translate(960)">
+    <path fill="#103d35" d="M12 222C26 155 3 94 41 42C76 -6 153 5 160 55L151 51C128 10 51 43 57 107Q62 183 94 222Z"/>
+    <path fill="#20654d" d="M17 177C23 113 1 10 114 12Q24 24 32 120Z"/>
+    <path d="M125 30C133 65 86 72 95 111S166 159 156 113C151 91 118 101 134 119M55 42Q49 89 22 112M154 44Q174 61 156 85" stroke="#28805c" fill="none" stroke-width="7" stroke-linecap="round"/>
+    <use xlink:href="#leaf" transform="translate(106 71) scale(-.7 .73)"/>
+    <use xlink:href="#leaf" transform="translate(114 66) rotate(50) scale(.61)"/>
+    <use xlink:href="#leaf" transform="translate(100 120) rotate(72) scale(-.77 .93)"/>
+    <use xlink:href="#leaf" transform="translate(119 140) rotate(138) scale(.91)"/>
+    <use xlink:href="#leaf" transform="translate(163 66) rotate(21) scale(.4)"/>
+    <use xlink:href="#leaf" transform="translate(19 112) rotate(12) scale(.84)"/>
+    <use xlink:href="#leaf" transform="translate(67 188) rotate(-12) scale(.81)"/>
+  </g>
+  <!-- Buzora -->
+  <g id="spires" transform="translate(1152)">
+    <path fill="url(#blueIce)" d="M9 222L22 84 45 68 68 77 76 27 100 8 129 28 134 110 153 83 169 91 183 222Z"/>
+    <path fill="#164477" d="M100 8L129 28 140 199 96 222 107 45ZM45 68L68 77 63 150 52 164ZM153 83L169 91 183 222 153 219 165 107Z"/>
+    <path fill="#7fbddc" d="M22 84L45 68 68 77 50 87 41 105 34 91ZM76 27L100 8 129 28 111 32 94 52 90 37ZM134 110L153 83 169 91 153 99 146 118Z"/>
+    <path fill="#5c9fc5" d="M76 27L90 37 71 176ZM134 110L146 118 138 202ZM22 84L34 91 17 190Z"/>
+    <path fill="#205789" d="M15 214L59 131 83 119 118 172 160 152 183 222H15Z"/>
+  </g>
+  <g id="falls" transform="translate(1344)">
+    <path fill="#103768" d="M9 222L15 128 31 107 36 47 54 22 97 30 143 19 164 45 162 94 179 129 183 222Z"/>
+    <path fill="#195184" d="M15 128L31 107 36 47 50 63 39 108ZM164 45L162 94 179 129 153 109Z"/>
+    <path fill="url(#blueIce)" d="M59 39Q71 109 29 181L48 222H168L153 167Q130 91 141 33L99 44Z"/>
+    <path fill="#68aaca" d="M61 48L75 56Q72 121 46 163Q68 98 61 48ZM85 54L100 60 96 154ZM126 51L139 44Q132 107 149 155Q125 131 126 51Z"/>
+    <path fill="#326d9b" d="M78 55L84 60 72 165ZM105 54L121 48 114 176Z"/>
+    <path fill="#94c5d8" d="M36 47L54 22 97 30 143 19 164 45 151 41 140 47 132 45 125 66 117 48 99 58 91 51 78 57 61 46 50 64 46 45Z"/>
+    <path fill="#3a79a8" d="M20 177L51 153 63 165 86 142 119 157 136 148 173 170 159 222H41Z"/>
+  </g>
+</svg>

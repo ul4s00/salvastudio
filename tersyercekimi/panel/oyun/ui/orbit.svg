@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="660" height="430" viewBox="-330 -215 660 430">
+  <defs>
+    <radialGradient id="light">
+      <stop stop-color="#fffbbc"/><stop offset=".34" stop-color="#ffdc45" stop-opacity=".47"/><stop offset="1" stop-color="#ffb926" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="star" x2="0" y2="1">
+      <stop stop-color="#fff8a5"/><stop offset=".47" stop-color="#ffeb44"/><stop offset="1" stop-color="#ffac15"/>
+    </linearGradient>
+    <g id="burst">
+      <circle r="87" fill="url(#light)"/>
+      <path d="M0-40 13-14 42-11 21 10 26 39 0 25-26 39-21 10-42-11-13-14Z" fill="#ff921d" stroke="#ff921d" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M0-44 13-18 42-15 21 6 26 35 0 21-26 35-21 6-42-15-13-18Z" fill="url(#star)" stroke="#fff58d" stroke-width="5" stroke-linejoin="round"/>
+      <path fill="#fff" d="M0-42-9-12-40-14-13-18Z"/>
+    </g>
+    <path id="shine" fill="#fffde4" d="M0-20Q2-2 14 0 2 2 0 20-2 2-14 0-2-2 0-20"/>
+  </defs>
+  <path d="M-154 142C-272 162-283 90-204 33S50-92 172-120C266-142 314-105 277-56Q261-31 228-8" fill="none" stroke="#a6fff0" stroke-width="3" opacity=".65"/>
+  <use xlink:href="#burst" transform="translate(254 -133) rotate(12) scale(.94)"/>
+  <circle cx="-232" cy="46" r="3" fill="#c4fff1"/>
+  <circle cx="151" cy="-137" r="2.5" fill="#c4fff1"/>
+</svg>

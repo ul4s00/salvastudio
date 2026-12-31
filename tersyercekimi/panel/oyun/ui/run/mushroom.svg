@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <title>Mantaros — Dev Mantar Kemeri</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#041822"/><stop offset=".28" stop-color="#0b3b39"/>
+      <stop offset=".58" stop-color="#176e59"/><stop offset=".82" stop-color="#279971"/><stop offset="1" stop-color="#0c453a"/>
+    </linearGradient>
+    <radialGradient id="day" cx=".62" cy=".58" r=".56" gradientTransform="translate(0 .24) scale(1 .6)">
+      <stop stop-color="#a2ffd4"/><stop offset=".28" stop-color="#48d69f" stop-opacity=".72"/><stop offset=".72" stop-color="#1c966c" stop-opacity=".18"/><stop offset="1" stop-color="#0f5e48" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="#87ffcf" stop-opacity=".07"/><stop offset=".5" stop-color="#5cf5be" stop-opacity=".2"/><stop offset="1" stop-color="#38d9a0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cap" x1=".45" y1=".05" x2=".55" y2=".95">
+      <stop stop-color="#8c4da6"/><stop offset=".52" stop-color="#5a2e78"/><stop offset="1" stop-color="#2e2152"/>
+    </linearGradient>
+    <linearGradient id="capRim" x1=".9" y1=".05" x2=".15" y2=".95">
+      <stop stop-color="#d89ee8"/><stop offset=".55" stop-color="#9e5ec2" stop-opacity=".65"/><stop offset="1" stop-color="#6b3b8c" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="stem" x1=".3" y1="0" x2=".6" y2="1">
+      <stop stop-color="#134e44"/><stop offset=".55" stop-color="#1c6e5c"/><stop offset="1" stop-color="#2a9475"/>
+    </linearGradient>
+    <linearGradient id="gill" x2="0" y2="1">
+      <stop stop-color="#8dffda" stop-opacity=".55"/><stop offset="1" stop-color="#33b88c" stop-opacity=".08"/>
+    </linearGradient>
+    <linearGradient id="spire" x1=".25" y1=".1" x2=".4" y2="1">
+      <stop stop-color="#08302c"/><stop offset="1" stop-color="#146350"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H800V800H0Z"/>
+  <path fill="url(#day)" d="M0 0H800V800H0Z"/>
+  <!-- Orman ışığı huzmeleri -->
+  <path fill="url(#light)" d="M172 0H246L14 504H0V318Z"/>
+  <path fill="url(#light)" d="M254 0H334L142 486H12Z"/>
+  <!-- Uzaktaki sisli mantar siluetleri -->
+  <path fill="#136350" d="M0 474Q84 446 156 462Q218 430 278 450V404Q244 402 246 382Q274 352 316 382Q318 402 288 404V454Q364 470 436 476Q472 442 522 456Q598 486 676 460Q742 436 800 444V800H0Z"/>
+  <path fill="#1e8067" d="M286 502Q406 476 492 496Q572 508 666 472Q732 456 800 462V800H286Z"/>
+  <!-- Sol yosunlu kaya sütunu ve sarkan sarmaşıklar -->
+  <path fill="url(#spire)" d="M0 294Q48 266 94 278Q122 308 138 372Q178 394 236 416Q276 456 294 568H0Z"/>
+  <path fill="#52d69f" opacity=".2" d="M0 294Q48 266 94 278Q54 282 14 316Z"/>
+  <path fill="none" stroke="#186b56" stroke-width="4" stroke-linecap="round" opacity=".65" d="M58 0Q46 98 64 176M116 0Q128 74 110 142M736 0Q720 88 738 158"/>
+  <g fill="#9effdc" opacity=".7">
+    <circle cx="64" cy="180" r="5"/><circle cx="110" cy="146" r="4"/><circle cx="738" cy="162" r="5"/>
+  </g>
+  <!-- Dev Mantar Kemeri: kalın kıvrımlı ana gövde + kemer kökü + raf mantarları -->
+  <path fill="url(#stem)" d="M352 544Q378 404 446 330Q496 280 562 278Q638 276 686 338Q724 390 704 522L616 556Q646 468 656 414Q660 356 618 322Q580 292 532 308Q484 326 458 388Q438 438 442 524Z"/>
+  <path fill="#52d9a8" opacity=".18" d="M374 494Q400 388 458 332Q498 296 544 294Q486 312 454 374Q418 442 406 512Z"/>
+  <!-- Ana gövdede küçük parlayan raf mantarları -->
+  <path fill="#7a4299" d="M388 418Q426 398 448 420Q420 432 388 418ZM660 402Q698 386 720 406Q690 416 660 402Z"/>
+  <path fill="#8dffda" opacity=".6" d="M394 420Q420 430 444 420Q420 424 394 420ZM666 404Q692 414 716 406Q692 408 666 404Z"/>
+  <!-- Dev Mantar Şapkası (kemerin üst tacı) -->
+  <path fill="url(#cap)" d="M294 342C306 232 444 178 584 184C708 190 792 254 800 342C724 314 644 294 556 292C462 290 374 312 294 342Z"/>
+  <!-- Şapka altı parlayan lameller -->
+  <path fill="url(#gill)" d="M312 338C392 310 472 292 558 294C642 296 716 314 786 338C712 344 636 330 558 328C476 326 392 342 312 338Z"/>
+  <!-- Şapka üst ışık ve yumuşak benekler -->
+  <path fill="url(#capRim)" d="M310 326C334 236 456 184 584 188C652 190 706 212 746 244C696 214 634 202 568 202C454 202 362 246 310 326Z"/>
+  <g fill="#e6c4f5" opacity=".28">
+    <ellipse cx="436" cy="248" rx="22" ry="12" transform="rotate(-18 436 248)"/>
+    <ellipse cx="536" cy="222" rx="26" ry="13" transform="rotate(-4 536 222)"/>
+    <ellipse cx="642" cy="236" rx="20" ry="11" transform="rotate(14 642 236)"/>
+    <ellipse cx="378" cy="286" rx="14" ry="8" transform="rotate(-24 378 286)"/>
+  </g>
+  <!-- Kemer altından parlayan nane hilal ve yüzen sporlar -->
+  <path fill="#c4ffea" d="M566 346A20 20 0 1 0 586 376 19 19 0 0 1 566 346Z"/>
+  <g fill="#a6ffdf" opacity=".72">
+    <circle cx="486" cy="402" r="4"/><circle cx="526" cy="436" r="3"/><circle cx="614" cy="396" r="3.5"/>
+    <circle cx="326" cy="242" r="3.5"/><circle cx="212" cy="322" r="3"/><circle cx="678" cy="458" r="4"/>
+  </g>
+  <g fill="#e5b8ff" opacity=".52">
+    <circle cx="458" cy="364" r="3"/><circle cx="602" cy="442" r="2.5"/><circle cx="268" cy="276" r="3"/>
+  </g>
+  <!-- Alt sis tepesi -->
+  <path fill="#146350" d="M0 492Q188 470 356 498Q498 518 624 504Q718 446 800 434V800H0Z"/>
+</svg>

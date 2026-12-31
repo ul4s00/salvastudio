@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <g id="powerTab" fill="#fff6e6" stroke="#fff6e6" stroke-width="3" stroke-linejoin="round">
+    <path d="M16 6H34L21 26H33L9 58L15 36H3Z"/>
+    <path d="M49 11L61 25H54V48H44V25H37Z"/>
+  </g>
+</svg>

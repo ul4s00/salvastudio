@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="680" height="320" viewBox="0 0 680 320">
+  <title>Flipboots</title>
+  <defs>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#fffab3"/><stop offset=".22" stop-color="#ffe873"/>
+      <stop offset=".58" stop-color="#ffcb37"/><stop offset="1" stop-color="#ff931e"/>
+    </linearGradient>
+    <linearGradient id="ice" x2="0" y2="1">
+      <stop stop-color="white"/><stop offset=".52" stop-color="#fffef2"/><stop offset="1" stop-color="#b4e8e3"/>
+    </linearGradient>
+    <g id="top" fill-rule="evenodd">
+      <path d="M0 0H61V22H25V38H54V58H25V92H0Z"/>
+      <path d="M70 0H96V70H130V92H70Z"/>
+      <path d="M139 0H164V92H139Z"/>
+      <path d="M175 0H215Q249 0 249 32T215 63H201V92H175ZM201 21V43H212Q223 43 223 32T212 21Z"/>
+    </g>
+    <g id="bottom" fill-rule="evenodd">
+      <path d="M0 0H39Q71 0 71 23Q71 37 59 44Q76 50 76 67Q76 92 42 92H0ZM25 20V36H37Q46 36 46 28T37 20ZM25 54V72H39Q50 72 50 63T39 54Z"/>
+      <path id="o" d="M86 46Q86 -2 127 -2T168 46T127 94T86 46ZM112 46Q112 72 127 72T142 46T127 20T112 46Z"/>
+      <use xlink:href="#o" x="91"/>
+      <path d="M265 0H337V23H314V92H289V23H265Z"/>
+      <path transform="translate(119)" d="M296 7 286 27Q256 13 256 26C256 36 300 30 300 62Q300 96 263 94Q241 94 225 84L236 64Q265 81 272 69C280 56 229 62 229 29Q229-2 264-2Q282-2 296 7Z"/>
+    </g>
+    <g id="arrow">
+      <path d="M-28 17 0-13 28 17M-28-13 0-43 28-13" fill="none" stroke="#061b32" stroke-width="28"/>
+      <path d="M-28 17 0-13 28 17M-28-13 0-43 28-13" fill="none" stroke="#087989" stroke-width="14"/>
+      <path d="M-28 12 0-18 28 12M-28-18 0-48 28-18" fill="none" stroke="#5ff2d6" stroke-width="14"/>
+    </g>
+  </defs>
+  <g stroke-linejoin="round" stroke-linecap="round" transform="rotate(-3 340 160)">
+    <use xlink:href="#arrow" transform="translate(70 104)"/>
+    <use xlink:href="#arrow" transform="translate(602 73) rotate(180)"/>
+    <g transform="translate(164 21) skewX(-6) scale(1.43 1.38)">
+      <use xlink:href="#top" y="12" fill="#06182d" stroke="#06182d" stroke-width="17"/>
+      <use xlink:href="#top" fill="#06182d" stroke="#06182d" stroke-width="16"/>
+      <use xlink:href="#top" y="8" fill="#3a8b9c" stroke="#3a8b9c" stroke-width="2"/>
+      <use xlink:href="#top" y="4" fill="#74bfc6" stroke="#74bfc6" stroke-width="2"/>
+      <use xlink:href="#top" fill="url(#ice)" stroke="#fffef3" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(36 164) skewX(-6) scale(1.47 1.24)">
+      <use xlink:href="#bottom" y="13" fill="#05152b" stroke="#05152b" stroke-width="25"/>
+      <use xlink:href="#bottom" fill="#06182d" stroke="#06182d" stroke-width="23"/>
+      <use xlink:href="#bottom" y="10" fill="#bd4414" stroke="#bd4414" stroke-width="2"/>
+      <use xlink:href="#bottom" y="6" fill="#f57912" stroke="#f57912" stroke-width="2"/>
+      <use xlink:href="#bottom" fill="url(#gold)" stroke="#ffdf62" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

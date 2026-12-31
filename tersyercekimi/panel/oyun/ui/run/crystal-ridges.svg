@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="512" viewBox="0 0 1024 512">
+  <defs>
+    <linearGradient id="ridge" x1=".5" y1="0" x2=".5" y2=".65">
+      <stop stop-color="#3c1a7a"/><stop offset=".55" stop-color="#5d28ab"/><stop offset="1" stop-color="#7c3cd1"/>
+    </linearGradient>
+    <linearGradient id="cliff" x1=".5" y1="0" x2=".5" y2=".52">
+      <stop stop-color="#220e52"/><stop offset="1" stop-color="#481e8c"/>
+    </linearGradient>
+  </defs>
+  <!-- Kesintisiz yatay kristal dağ sırası (x=0 ve x=1024: y=152) -->
+  <path fill="url(#ridge)" d="M0 152L46 132 74 96 108 134 156 122 194 148 232 182 276 156 306 112 332 162 374 198 438 232 496 218 544 166 576 124 612 168 656 152 694 94 726 142 778 176 824 162 864 118 902 158 958 170 996 148 1024 152V512H0Z"/>
+  <path fill="#b975ff" opacity=".25" d="M46 132L74 96 78 164 46 160ZM276 156L306 112 308 184 276 178ZM544 166L576 124 578 196 544 192ZM656 152L694 94 698 176 662 172ZM824 162L864 118 866 184 830 182Z"/>
+  <!-- Ön ametist kayalık sırası (x=0 ve x=1024: y=192) -->
+  <path fill="url(#cliff)" d="M0 192L38 176 84 188 128 160 166 214 224 236 272 264 334 252 382 288 446 296 492 266 542 254 584 210 626 198 666 154 712 146 756 188 812 224 868 252 924 222 978 184 1024 192V512H0Z"/>
+  <path fill="#140736" opacity=".36" d="M128 160L166 214 140 236 118 214ZM382 288L446 296 420 326ZM666 154L712 146 694 196 654 202ZM924 222L978 184 958 232Z"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.4"/></filter>
+  </defs>
+  <circle cx="64" cy="68" r="54" fill="#021321" opacity=".65" filter="url(#blur)"/>
+  
+  <circle cx="64" cy="64" r="54" fill="#345661" stroke="#061b32" stroke-width="4"/>
+  <circle cx="64" cy="63" r="48" fill="#163547"/>
+  <path d="M15 46a52 52 0 0 1 17-23" fill="none" stroke="#9bbbbb" stroke-width="3"/>
+  <g transform="rotate(-5 64 64)">
+    <rect x="26" y="27" width="76" height="76" rx="10" fill="#799aa2" stroke="#061b32" stroke-width="4"/>
+    <path d="M26 33q0-10 10-10h56q10 0 10 10v46L86 95H36q-10 0-10-10Z" fill="#061b32" stroke="#061b32" stroke-width="4"/>
+    <path d="M28 34q0-9 9-9h54q9 0 9 9v5H28Z" fill="#4d898e"/>
+    <path d="M29 46v38q0 8 8 8h47" fill="none" stroke="#345661" stroke-width="2.5"/>
+    <path d="M85 94v-8q0-8 8-8h8Z" fill="#799aa2"/>
+    <g fill="#9bbbbb" stroke="#061b32" stroke-width="3.5">
+      <rect x="40" y="16" width="10" height="17" rx="5"/>
+      <rect x="78" y="16" width="10" height="17" rx="5"/>
+    </g>
+    <path d="M55 28h11" fill="none" stroke="#9bbbbb" stroke-width="2.5"/>
+  </g>
+  <circle cx="101" cy="103" r="16" fill="#061b32"/>
+  <circle cx="101" cy="102" r="12.8" fill="#5ff2d6"/>
+  <path d="m94.5 102 4.5 4.5 9-10" fill="none" stroke="#061b32" stroke-width="4.5"/>
+</svg>

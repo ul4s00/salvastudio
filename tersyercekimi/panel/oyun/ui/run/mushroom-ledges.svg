@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="512" viewBox="0 0 1024 512">
+  <defs>
+    <linearGradient id="cliff" x1=".5" y1="0" x2=".5" y2="1">
+      <stop stop-color="#06211f"/><stop offset="1" stop-color="#114a3b"/>
+    </linearGradient>
+    <radialGradient id="pool">
+      <stop stop-color="#1ca17b"/><stop offset="1" stop-color="#0b4a3c" stop-opacity="0"/>
+    </radialGradient>
+    <g id="glowcap">
+      <path fill="#236b58" d="M-7 2Q-4 -20 -8 -36H7Q5 -18 10 2Z"/>
+      <path fill="#6be8be" d="M-5 2Q-3 -16 -6 -30H1L3 2Z" opacity=".45"/>
+      <path fill="#7c3e96" d="M-32 -32C-24 -64 24 -64 32 -32Q0 -22 -32 -32Z"/>
+      <path fill="#b975d6" d="M-26 -37C-16 -58 14 -58 24 -38Q0 -46 -26 -37Z"/>
+      <ellipse cy="-32" rx="26" ry="5" fill="#7dffcf" opacity=".78"/>
+      <g fill="#f0d9ff" opacity=".7"><circle cx="-11" cy="-45" r="3.5"/><circle cx="4" cy="-51" r="4"/><circle cx="15" cy="-42" r="3"/></g>
+    </g>
+    <g id="fern">
+      <path fill="#1e7556" d="M0 0Q-14 -24 -4 -44Q8 -32 0 0ZM2 0Q16 -22 24 -34Q12 -12 2 0Z"/>
+      <path fill="#45b884" d="M0 0Q-10 -22 -4 -42Q4 -28 0 0Z" opacity=".6"/>
+    </g>
+  </defs>
+  <!-- Ön yosunlu kayalıklarda parlayan orman mantarları ve eğreltiotları -->
+  <use xlink:href="#fern" transform="translate(56 276) rotate(-14)"/>
+  <use xlink:href="#glowcap" transform="translate(96 280) rotate(8) scale(.92)"/>
+  <use xlink:href="#glowcap" transform="translate(468 296) rotate(-8) scale(.82)"/>
+  <use xlink:href="#fern" transform="translate(502 292) rotate(16) scale(.88)"/>
+  <use xlink:href="#glowcap" transform="translate(722 252) rotate(5) scale(1.06)"/>
+  <use xlink:href="#glowcap" transform="translate(766 266) rotate(14) scale(.58)"/>
+  <use xlink:href="#glowcap" transform="translate(928 308) rotate(-12) scale(.78)"/>
+  <!-- Kesintisiz ön yosunlu kayalıklar (x=0 ve x=1024: y=268) -->
+  <path fill="url(#cliff)" d="M0 268Q68 274 128 292Q188 334 268 354Q354 366 426 328Q486 278 558 284Q626 306 678 260Q734 238 796 264Q854 316 922 314Q976 284 1024 268V512H0Z"/>
+  <path fill="#041716" opacity=".38" d="M0 512L296 420 452 382 544 342 612 316 678 260 734 244 796 264 846 312 922 314 976 284 1024 268V512Z"/>
+  <path fill="#0a2e28" d="M0 268Q126 292 178 334Q268 364 368 378Q504 398 588 368Q666 340 748 326Q832 356 916 336Q974 288 1024 268V512H0Z"/>
+  <ellipse fill="url(#pool)" cx="512" cy="508" rx="512" ry="228"/>
+</svg>

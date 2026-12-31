@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="64" viewBox="0 0 1024 64">
+  <defs>
+    <linearGradient id="rock" x2="0" y2="1">
+      <stop stop-color="#5c2d6e"/><stop offset=".6" stop-color="#381d4a"/><stop offset="1" stop-color="#191630"/>
+    </linearGradient>
+    <linearGradient id="crust" x2="0" y2="1">
+      <stop stop-color="#d98fd9"/><stop offset=".85" stop-color="#b56cb5"/><stop offset="1" stop-color="#924c99"/>
+    </linearGradient>
+  </defs>
+  <!-- Derin yosun-mor alt tabaka (x=0 ve x=1024: y=47) -->
+  <path fill="url(#rock)" d="M0 0H1024V47Q988 55 948 45Q896 56 844 46Q788 58 728 46Q664 58 604 47Q536 56 468 45Q398 56 328 46Q260 57 192 45Q122 56 58 46Q28 52 0 47Z"/>
+  <path fill="#143d30" opacity=".48" d="M58 46Q92 35 128 44Q96 54 58 46ZM328 46Q368 36 408 46Q368 56 328 46ZM604 47Q646 36 688 47Q646 57 604 47ZM844 46Q888 35 928 46Q888 56 844 46Z"/>
+  <!-- Dalgalı orkide-miselyum yüzey katmanı (x=0 ve x=1024: y=28) -->
+  <path fill="url(#crust)" d="M0 0H1024V28Q984 36 936 25Q878 35 824 26Q762 36 704 25Q644 38 584 26Q514 37 446 26Q378 36 312 25Q244 37 178 26Q114 36 54 26Q26 32 0 28Z"/>
+  <path fill="#f7d4f7" opacity=".3" d="M0 8Q32 30 68 24Q42 8 0 8ZM178 26Q216 34 254 24Q216 8 178 26ZM446 26Q488 35 532 24Q492 7 446 26ZM704 25Q748 34 792 24Q752 8 704 25ZM936 25Q980 34 1024 26V10Q980 12 936 25Z"/>
+  <!-- Net koşu yüzeyi şeridi (Mantaros yakut sütunu tabanıyla uyumlu #f2b8f2) -->
+  <path fill="#f2b8f2" d="M0 0H1024V11H0Z"/>
+  <path fill="#fce0fc" d="M0 1H56Q84 6 96 11H0ZM154 11Q178 2 224 0H268Q292 5 304 11ZM412 11Q444 2 486 1Q510 6 520 11ZM624 0H678Q704 5 714 11H592ZM812 11Q840 2 886 0H924Q944 5 954 11ZM988 11Q1006 3 1024 1V11Z"/>
+  <path fill="#fff2ff" d="M0 0H1024V2H0Z"/>
+  <path fill="#f7ccf7" d="M0 10H1024V11H0Z"/>
+</svg>

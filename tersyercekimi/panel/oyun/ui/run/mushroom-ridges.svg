@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="512" viewBox="0 0 1024 512">
+  <defs>
+    <linearGradient id="ridge" x1=".5" y1="0" x2=".5" y2=".65">
+      <stop stop-color="#0e4d40"/><stop offset=".58" stop-color="#1a735b"/><stop offset="1" stop-color="#299c77"/>
+    </linearGradient>
+    <linearGradient id="cliff" x1=".5" y1="0" x2=".5" y2=".5">
+      <stop stop-color="#082e29"/><stop offset="1" stop-color="#135947"/>
+    </linearGradient>
+  </defs>
+  <!-- Uzak orman tepeleri ve çeşitli boylarda dev mantar siluetleri (x=0 ve x=1024: y=156) -->
+  <path fill="url(#ridge)" d="M0 156Q72 132 138 148V114Q94 112 96 90Q146 48 204 90Q206 112 164 114V152Q232 178 318 202Q396 232 478 214Q546 184 590 166V146Q564 144 566 130Q596 106 628 130Q630 144 606 146V162Q678 138 756 164Q816 186 868 158V126Q832 124 834 106Q882 70 936 106Q938 124 894 126V158Q964 170 1024 156V512H0Z"/>
+  <path fill="#52d9a4" opacity=".22" d="M96 90Q146 48 204 90Q150 68 96 90ZM566 130Q596 106 628 130Q596 116 566 130ZM834 106Q882 70 936 106Q884 86 834 106Z"/>
+  <!-- Ön yosunlu kaya sırtı (x=0 ve x=1024: y=194) -->
+  <path fill="url(#cliff)" d="M0 194Q68 172 134 196Q204 226 276 262Q354 282 436 296Q516 278 588 232Q656 178 726 154Q792 178 854 238Q934 218 1024 194V512H0Z"/>
+  <path fill="#051f1d" opacity=".32" d="M134 196Q166 232 138 250Q114 230 134 196ZM436 296Q472 288 456 322ZM726 154Q696 186 716 206Q746 188 726 154Z"/>
+</svg>

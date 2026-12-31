@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120">
+  <title>Kâşif şapkası</title>
+  <desc>Explorer hat</desc>
+  <defs>
+    <linearGradient id="kasifItemSand" x2=".12" y2="1">
+      <stop stop-color="#ffefbe"/><stop offset=".52" stop-color="#d7bf85"/><stop offset="1" stop-color="#99865a"/>
+    </linearGradient>
+    <linearGradient id="kasifItemLeather" x2=".12" y2="1">
+      <stop stop-color="#98724a"/><stop offset=".52" stop-color="#735238"/><stop offset="1" stop-color="#432e2b"/>
+    </linearGradient>
+    <linearGradient id="kasifItemBrim" x2="0" y2="1">
+      <stop stop-color="#fff0bd"/><stop offset=".52" stop-color="#e3c689"/><stop offset="1" stop-color="#ad905d"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(5 80 60)" stroke="#051a2f" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <g id="kasifItemHat">
+      <rect x="68" y="13" width="24" height="14" rx="7" fill="#b59a63"/>
+      <path d="M75 18H81" stroke="#fff4cd" stroke-width="3"/>
+      <path d="M24 80Q26 22 80 22Q134 22 136 80Z" fill="url(#kasifItemSand)"/>
+      <path d="M77 25Q53 34 53 68M87 25Q110 37 110 65" stroke="#a38a56" stroke-width="3.5" fill="none"/>
+      <path d="M37 52Q43 39 56 34M68 43Q72 36 79 32" stroke="#fff7d5" fill="none"/>
+      <g fill="#3c4441" stroke="#a28a59" stroke-width="2.5">
+        <circle cx="76" cy="51" r="4"/><circle cx="91" cy="51" r="4"/>
+      </g>
+      <path d="M25 59Q80 70 135 59L138 81Q81 93 22 81Z" fill="url(#kasifItemLeather)"/>
+      <path d="M33 68L39 69M48 70L54 71M63 72H69M78 72H84M123 69L128 68" stroke-width="3" stroke="#d7aa76"/>
+      <path d="M8 94Q79 61 152 94Q161 106 140 105Q79 98 20 105Q0 107 8 94Z" fill="#816747"/>
+      <path d="M8 92L23 77Q78 85 137 77L152 92Q158 100 147 99Q80 88 13 99Q2 100 8 92Z" fill="url(#kasifItemBrim)"/>
+      <path d="M21 91L27 86 50 87M60 87H63M126 86H134" fill="none" stroke="#fff6ce" stroke-width="3.5"/>
+      <path d="M93 63L104 53 118 57 121 72 109 85 95 78Z" fill="#efdfad" stroke-width="3.5"/>
+      <path d="M99 65L106 59 114 62 115 71 108 79 100 74Z" fill="#2bf6cd" stroke="#145c63" stroke-width="2.5"/>
+      <path d="M99 65L106 59 108 68ZM108 68L114 62 115 71Z" stroke="none" fill="#d0fff9"/>
+      <path d="M100 74L108 68V79Z" stroke="none" fill="#0ba49b"/>
+    </g>
+  </g>
+</svg>

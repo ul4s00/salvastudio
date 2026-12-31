@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="480" viewBox="-20 0 120 96">
+  <title>Yıldıza uzanan robot</title>
+
+  <defs>
+    <linearGradient id="ivory" x2=".16" y2="1">
+      <stop offset="0" stop-color="#fffef3"/>
+      <stop offset=".76" stop-color="#ffefcf"/>
+      <stop offset="1" stop-color="#b9d3cf"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2=".7" y2="1">
+      <stop offset="0" stop-color="#17344d"/>
+      <stop offset="1" stop-color="#041229"/>
+    </linearGradient>
+    <path id="bootL" d="M431 858
+      Q409 851 389 861 Q365 874 319 913
+      C283 942 286 989 316 1026
+      Q337 1053 360 1054 Q382 1055 399 1030
+      L421 998 480 934 Q498 912 490 892Z"/>
+    <path id="bootR" d="M645 766
+      C680 745 735 754 760 779 Q789 804 771 838
+      L726 918 Q715 937 697 931
+      Q652 915 595 906 Q570 900 579 875
+      Q588 844 616 801 Q633 774 645 766Z"/>
+    <clipPath id="toeL"><use href="#bootL"/></clipPath>
+    <clipPath id="toeR"><use href="#bootR"/></clipPath>
+  </defs>
+
+  <g transform="translate(40 48) scale(.102) translate(-619 -638)"
+     stroke="#051a2f" stroke-width="16" stroke-linejoin="round" stroke-linecap="round">
+
+    <!-- Uzanılan taraftaki kol ve açık el -->
+    <path fill="#45667c" d="M693 623
+      Q757 576 817 498 L847 467 Q858 457 873 466
+      L914 516 Q927 533 909 551
+      Q831 631 753 681 Q730 696 710 682Z"/>
+    <path fill="url(#ivory)" d="M858 465
+      C860 430 873 400 892 390 C907 380 924 385 931 399
+      Q938 412 928 432
+      Q957 407 979 419 C1000 429 1004 452 990 474
+      Q977 494 949 509 Q942 530 921 534
+      C898 533 861 496 858 465Z"/>
+
+    <!-- Geride kalan kol ve eldiven -->
+    <path fill="#45667c" d="M498 699
+      Q474 692 445 705 L352 726 Q329 734 334 756
+      Q341 788 364 804 Q374 813 390 805
+      L489 762 Q514 750 516 727Z"/>
+    <path fill="url(#ivory)" d="M335 731
+      C309 731 269 748 251 769 C232 793 238 820 257 833
+      Q274 846 301 837 Q307 862 330 855
+      Q353 848 371 813 Q374 805 366 799
+      Q338 779 335 742Z"/>
+
+    <!-- Bacaklar ve botların kesintisiz turuncu uçları -->
+    <path fill="#3a536e" d="M499 791 L548 837 493 900
+      Q478 917 456 909 Q430 902 422 878
+      Q417 866 428 854Z"/>
+    <path fill="#3a536e" d="M586 788 Q610 777 639 780
+      L665 810 632 856 590 838 562 823Z"/>
+    <use href="#bootL" fill="url(#ivory)" stroke="none"/>
+    <path clip-path="url(#toeL)" fill="#ff9d2e" stroke="none"
+          d="M307 907 Q325 975 378 1000 Q397 1009 418 1005
+             L402 1069 332 1074 278 1009 276 938Z"/>
+    <use href="#bootL" fill="none"/>
+    <path fill="#3a536e" d="M427 861 Q438 841 500 790
+      L548 836 488 901 Q472 916 452 906 Q422 893 425 872Z"/>
+
+    <!-- Gövde ve kemer plakası -->
+    <path fill="#3a536e" d="M459 681 L665 615
+      Q703 626 714 672 Q729 712 710 757
+      L662 797 Q625 820 570 837 Q548 844 533 828
+      L492 795 Q478 782 471 755Z"/>
+    <path fill="#ffad38" d="M547 710 L683 663
+      Q700 683 688 736 Q687 747 677 753
+      L587 781 Q577 784 572 773Z"/>
+    <path d="M602 728 L659 708" fill="none" stroke="#fff4bf" stroke-width="20"/>
+    <use href="#bootR" fill="url(#ivory)" stroke="none"/>
+    <path clip-path="url(#toeR)" fill="#ff9d2e" stroke="none"
+          d="M578 856 Q632 851 689 868 Q719 877 740 896
+             L725 946 562 912Z"/>
+    <use href="#bootR" fill="none"/>
+
+    <!-- Anten, arka kabuk ve öne taşan krem kask -->
+    <circle cx="371" cy="278" r="60" fill="#ff504a"/>
+    <ellipse cx="351" cy="257" rx="18" ry="17" fill="white" stroke="none"/>
+    <path fill="url(#ivory)" d="M392 331 Q397 310 419 306
+      L466 354 423 372Z"/>
+    <path fill="#8eabb4" d="M431 366
+      C343 369 286 420 274 481 Q266 514 278 554
+      L333 673 C350 722 396 749 447 737
+      L538 709 481 384Z"/>
+    <path fill="url(#ivory)" d="M420 364
+      Q472 355 520 342 L625 313
+      C678 299 715 321 744 362
+      Q776 407 802 490 C825 556 816 606 773 629
+      Q757 638 729 647 L523 713
+      C465 731 422 711 402 671
+      L346 513 C323 449 350 389 398 370 Q409 366 420 364Z"/>
+    <path d="M410 404 Q427 393 452 386 L574 350"
+          fill="none" stroke="white" stroke-width="17"/>
+
+    <!-- Vizör ve sağ üste bakan gözler -->
+    <path fill="url(#screen)" stroke-width="13" d="M468 421
+      L654 363 Q706 345 735 385 Q755 415 776 473
+      C792 521 780 555 740 571 L543 637
+      Q488 656 460 617 Q444 595 423 532
+      C403 474 418 438 468 421Z"/>
+    <path fill="#587c94" opacity=".45" stroke="none" d="M436 511
+      Q426 469 455 448 Q465 440 486 434 L548 414
+      L528 466 Q526 476 515 480Z"/>
+    <g transform="rotate(-21 596 491)" stroke="none">
+      <rect x="570" y="432" width="53" height="118" rx="26" fill="#4ff0d8"/>
+      <rect x="585" y="442" width="26" height="41" rx="13" fill="#d9fffb"/>
+    </g>
+    <g transform="rotate(-21 714 448)" stroke="none">
+      <rect x="689" y="391" width="50" height="114" rx="25" fill="#4ff0d8"/>
+      <rect x="702" y="400" width="26" height="40" rx="13" fill="#d9fffb"/>
+    </g>
+
+    <!-- Kulak modülü -->
+    <path fill="#ff9932" d="M301 514
+      Q342 495 362 529 Q369 539 373 555
+      L391 609 Q405 652 369 668 L344 678
+      Q308 690 290 654 L266 590 Q250 545 280 525Z"/>
+    <path d="M311 565 L331 620" fill="none" stroke="#ffe792" stroke-width="23"/>
+  </g>
+</svg>

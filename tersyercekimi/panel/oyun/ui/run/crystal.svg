@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <title>Kristalya — Kristal Kemeri</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#0b0726"/><stop offset=".28" stop-color="#221152"/>
+      <stop offset=".58" stop-color="#5a269c"/><stop offset=".82" stop-color="#7c3cc4"/><stop offset="1" stop-color="#2f1463"/>
+    </linearGradient>
+    <radialGradient id="day" cx=".63" cy=".58" r=".56" gradientTransform="translate(0 .23) scale(1 .62)">
+      <stop stop-color="#f2c4ff"/><stop offset=".26" stop-color="#c46bff" stop-opacity=".75"/><stop offset=".72" stop-color="#7d36cf" stop-opacity=".18"/><stop offset="1" stop-color="#4e1f91" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="#e5b0ff" stop-opacity=".08"/><stop offset=".5" stop-color="#c98fff" stop-opacity=".22"/><stop offset="1" stop-color="#9e62ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="prismRay" x2="0" y2="1">
+      <stop stop-color="#8cf5ff" stop-opacity=".06"/><stop offset=".48" stop-color="#9beeff" stop-opacity=".16"/><stop offset="1" stop-color="#8cf5ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="arch" x1=".52" y1=".04" x2=".38" y2=".88">
+      <stop stop-color="#6b37b8"/><stop offset=".28" stop-color="#461e8c"/><stop offset=".65" stop-color="#351673"/><stop offset="1" stop-color="#6c34ba"/>
+    </linearGradient>
+    <linearGradient id="shade" x1=".5" y1=".08" x2=".32" y2="1">
+      <stop stop-color="#230e54"/><stop offset=".6" stop-color="#3a187d"/><stop offset="1" stop-color="#652fb3"/>
+    </linearGradient>
+    <linearGradient id="rim" x1=".92" y1=".05" x2=".08" y2="1">
+      <stop stop-color="#ffd9ff"/><stop offset=".45" stop-color="#df87ff" stop-opacity=".85"/><stop offset="1" stop-color="#a84cff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="spire" x1=".25" y1=".1" x2=".42" y2="1">
+      <stop stop-color="#221054"/><stop offset="1" stop-color="#532399"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H800V800H0Z"/>
+  <path fill="url(#day)" d="M0 0H800V800H0Z"/>
+  <!-- Prizma ışık huzmeleri -->
+  <path fill="url(#light)" d="M168 0H248L10 510H0V310Z"/>
+  <path fill="url(#prismRay)" d="M235 0H305L125 485H20Z"/>
+  <path fill="url(#light)" d="M620 0H690L800 280V410L560 0Z" opacity=".6"/>
+  <!-- Uzak kristal kuleler -->
+  <path fill="#5d28a3" d="M0 468L82 436 135 446 184 418 228 442 268 424 282 372 296 346 312 378 320 426 355 440 436 472 478 466 492 406 508 380 524 412 534 456 588 476 664 456 728 420 800 432V800H0Z"/>
+  <path fill="#8242cf" d="M282 372L296 346 299 422 268 424ZM492 406L508 380 510 458 478 466Z" opacity=".55"/>
+  <path fill="#7536c2" d="M276 502L415 474 486 492 548 500 618 494 714 454 800 466V800H276Z"/>
+  <!-- Sol kristal sütun -->
+  <path fill="url(#spire)" d="M0 296L28 262 52 280 62 214 84 176 106 218 112 314 134 326 148 286 164 316 174 396 238 418 272 468 296 566H0Z"/>
+  <path fill="#b96eff" opacity=".32" d="M62 214L84 176 88 298 62 302ZM134 326L148 286 150 374Z"/>
+  <path fill="#140836" opacity=".4" d="M84 176L106 218 112 314 88 298Z"/>
+  <!-- Büyük Kristal Kemer -->
+  <path fill="url(#arch)" d="M226 510L316 426 336 392 356 382 370 320 398 296 412 246 446 226 474 208 514 192 558 184 602 188 640 202 672 226 700 258 724 296 756 318 800 352V590L602 558 626 492 652 446 672 418 668 370 650 326 626 296 594 276 558 272 522 284 492 310 462 352 444 406 438 474 456 522Z"/>
+  <!-- Kemer üstünden asimetrik yükselen kristal prizma kümeleri -->
+  <path fill="#6d32bd" d="M398 296L368 230 390 218 424 256Z"/>
+  <path fill="#52209c" d="M474 208L492 146 516 154 514 192Z"/>
+  <path fill="#7b3cd4" d="M514 192L544 106 574 132 564 186Z"/>
+  <path fill="#5c26a8" d="M564 186L600 144 616 168 602 188Z"/>
+  <path fill="#481c8f" d="M672 226L718 182 728 214 700 258Z"/>
+  <!-- Kemer iç gölgesi -->
+  <path fill="url(#shade)" d="M388 512L408 394 442 328 476 286 516 258 564 246 616 256 660 288 692 338 708 402 674 504 606 554 626 492 652 446 672 418 668 370 650 326 626 296 594 276 558 272 522 284 492 310 462 352 444 406 438 474 456 522Z"/>
+  <!-- Kristal yüzey parıltıları -->
+  <path fill="url(#rim)" d="M356 382L370 320 398 296 412 246 446 226 474 208 514 192 558 184 602 188 640 202 596 202 556 204 516 212 478 228 446 252 418 298 386 336 368 386Z"/>
+  <path fill="#fde8ff" opacity=".52" d="M544 106L554 156 518 190ZM492 146L498 182 476 206ZM368 230L390 246 398 294ZM600 144L594 176 566 186Z"/>
+  <path fill="#b96bff" opacity=".24" d="M442 328L476 286 516 258 498 242 456 266 426 306ZM616 256L650 238 692 276 660 288Z"/>
+  <!-- Kemer altında parlayan lila ay ve asılı kristal parçacıkları -->
+  <path fill="#f5deff" d="M568 328A22 22 0 1 0 590 360 20 20 0 0 1 568 328Z"/>
+  <g fill="#fff0ff" opacity=".82">
+    <path d="M504 374l5 8-5 8-5-8ZM628 346l4 6-4 6-4-6ZM334 226l4 7-4 7-4-7ZM182 178l3 5-3 5-3-5Z"/>
+    <path d="M518 446L511 424 519 406 527 426Z" fill="#e5abff" opacity=".76"/>
+    <path d="M511 424L519 406 520 434Z" fill="#ffffff" opacity=".45"/>
+    <path d="M608 418L602 402 609 388 615 404Z" fill="#9cf5ff" opacity=".7"/>
+  </g>
+  <!-- Alt pus tepesi -->
+  <path fill="#532299" d="M0 492L196 472 346 498 474 510 582 520 676 488 748 434 800 426V800H0Z"/>
+</svg>

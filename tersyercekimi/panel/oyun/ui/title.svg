@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="680" height="320" viewBox="0 0 680 320">
+  <title>Ters Yerçekimi</title>
+  <defs>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#fffab3"/><stop offset=".22" stop-color="#ffe873"/>
+      <stop offset=".58" stop-color="#ffcb37"/><stop offset="1" stop-color="#ff931e"/>
+    </linearGradient>
+    <linearGradient id="ice" x2="0" y2="1">
+      <stop stop-color="white"/><stop offset=".52" stop-color="#fffef2"/><stop offset="1" stop-color="#b4e8e3"/>
+    </linearGradient>
+    <path id="e" d="M0 0H62V21H26V35H56V55H26V71H63V92H0Z"/>
+    <path id="r" fill-rule="evenodd" d="M0 0H37Q71 0 71 31 71 50 54 58L74 92H44L28 62H26V92H0ZM26 21V42H35Q45 42 45 31T35 21Z"/>
+    <path id="i" d="M0 0H26V92H0ZM3-24H23V-7H3Z"/>
+    <g id="top">
+      <path d="M0 0H72V23H49V92H22V23H0Z"/>
+      <use xlink:href="#e" x="79"/>
+      <use xlink:href="#r" x="151"/>
+      <path d="M296 7 286 27Q256 13 256 26C256 36 300 30 300 62Q300 96 263 94Q241 94 225 84L236 64Q265 81 272 69C280 56 229 62 229 29Q229-2 264-2Q282-2 296 7Z"/>
+    </g>
+    <g id="bottom">
+      <path d="M0 0H29L43 34 57 0H85L56 58V92H29V58Z"/>
+      <use xlink:href="#e" x="88"/>
+      <use xlink:href="#r" x="160"/>
+      <path d="M311 9 298 29C272 13 265 27 265 47S275 78 299 63L312 83Q303 92 284 94L283 98Q299 99 293 111T261 119L264 108Q290 112 269 103L272 93Q237 89 237 47 237-2 281-2 300-2 311 9Z"/>
+      <use xlink:href="#e" x="318"/>
+      <path d="M390 0H416V34L437 0H467L436 44 469 92H437L416 56V92H390Z"/>
+      <use xlink:href="#i" x="473"/>
+      <path d="M509 0H539L555 42 572 0H601V92H576V45L563 79H546L534 45V92H509Z"/>
+      <use xlink:href="#i" x="611"/>
+    </g>
+    <g id="arrow">
+      <path d="M-28 17 0-13 28 17M-28-13 0-43 28-13" fill="none" stroke="#061b32" stroke-width="28"/>
+      <path d="M-28 17 0-13 28 17M-28-13 0-43 28-13" fill="none" stroke="#087989" stroke-width="14"/>
+      <path d="M-28 12 0-18 28 12M-28-18 0-48 28-18" fill="none" stroke="#5ff2d6" stroke-width="14"/>
+    </g>
+  </defs>
+  <g stroke-linejoin="round" stroke-linecap="round" transform="rotate(-3 340 160)">
+    <use xlink:href="#arrow" transform="translate(70 104)"/>
+    <use xlink:href="#arrow" transform="translate(602 73) rotate(180)"/>
+    <g transform="translate(133 21) skewX(-6) scale(1.43 1.38)">
+      <use xlink:href="#top" y="12" fill="#06182d" stroke="#06182d" stroke-width="17"/>
+      <use xlink:href="#top" fill="#06182d" stroke="#06182d" stroke-width="16"/>
+      <use xlink:href="#top" y="8" fill="#3a8b9c" stroke="#3a8b9c" stroke-width="2"/>
+      <use xlink:href="#top" y="4" fill="#74bfc6" stroke="#74bfc6" stroke-width="2"/>
+      <use xlink:href="#top" fill="url(#ice)" stroke="#fffef3" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(27 168) skewX(-6)">
+      <use xlink:href="#bottom" y="13" fill="#05152b" stroke="#05152b" stroke-width="25"/>
+      <use xlink:href="#bottom" fill="#06182d" stroke="#06182d" stroke-width="23"/>
+      <use xlink:href="#bottom" y="10" fill="#bd4414" stroke="#bd4414" stroke-width="2"/>
+      <use xlink:href="#bottom" y="6" fill="#f57912" stroke="#f57912" stroke-width="2"/>
+      <use xlink:href="#bottom" fill="url(#gold)" stroke="#ffdf62" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="96" viewBox="0 0 384 96">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <path fill="#ff9625" stroke="#082337" stroke-width="5" stroke-linecap="butt" d="M128 19H126C97 8 85 22 52 14Q49 14 63 28Q43 35 15 43Q11 45 17 48Q31 63 61 65L47 76Q93 72 101 79Q113 82 126 77H128"/>
+      <path fill="#ffdb45" d="M128 26Q106 19 79 29L89 34Q59 36 31 46Q55 55 84 57L71 65C91 62 110 76 128 70Z"/>
+      <path fill="#fff9d7" d="M128 36Q115 30 91 43L64 47C92 54 108 66 128 60Z"/>
+      <path stroke="#fff2ab" stroke-width="4" d="M105 20L114 20"/>
+    </g>
+    <g transform="translate(128)">
+      <path fill="#ff9625" stroke="#082337" stroke-width="5" stroke-linecap="butt" d="M128 19H126C96 9 80 26 39 20L54 34Q34 42 9 49Q29 59 51 58L34 71C74 70 79 78 101 81Q116 82 126 77H128"/>
+      <path fill="#ffdb45" d="M128 26C104 19 86 33 64 30L76 39Q48 45 28 48Q45 52 74 52L62 62Q82 61 100 71Q118 75 128 70Z"/>
+      <path fill="#fff9d7" d="M128 36C110 29 92 44 56 48Q83 50 100 58Q115 64 128 60Z"/>
+      <path stroke="#fff2ab" stroke-width="4" d="M104 20L114 20"/>
+    </g>
+    <g transform="translate(256)">
+      <path fill="#ff9625" stroke="#082337" stroke-width="5" stroke-linecap="butt" d="M128 19H126C99 8 80 26 59 21L70 32Q56 39 31 53Q27 56 33 57Q49 62 68 61L56 76Q78 72 96 78Q114 82 126 77H128"/>
+      <path fill="#ffdb45" d="M128 26Q113 19 83 31L91 37Q67 41 50 53Q66 56 89 52L78 64C98 65 111 76 128 70Z"/>
+      <path fill="#fff9d7" d="M128 36Q112 32 98 41L72 51Q90 51 105 58Q116 63 128 60Z"/>
+      <path stroke="#fff2ab" stroke-width="4" d="M105 20L114 20"/>
+    </g>
+  </g>
+</svg>

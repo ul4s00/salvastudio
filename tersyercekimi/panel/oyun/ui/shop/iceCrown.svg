@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120">
+  <title>Buz tacı</title>
+  <defs>
+    <linearGradient id="frost" x2="0" y2="1">
+      <stop stop-color="#e6f6ff"/><stop offset=".56" stop-color="#bfe6ff"/><stop offset="1" stop-color="#8cc4e8"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(5 80 60)" stroke="#051a2f" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <g id="pin" transform="translate(32.5 20) scale(1.02)">
+      <path d="M21 42L2 2" stroke-width="11"/>
+      <path d="M21 42L2 2" stroke="#fff3d4"/>
+      <circle r="11.5" fill="#ff504a"/>
+      <circle cx="-3.3" cy="-4.3" r="3.5" fill="white" stroke="none"/>
+    </g>
+    <g id="hat">
+      <path d="M30 92L8 45 16 30 39 46 41 42 57 35 60 49 63 29 80 6 97 29 100 49 103 34 121 19 121 46 144 30 152 45 130 92Z" fill="url(#frost)"/>
+      <path d="M15 36L39 79 12 46ZM44 46L59 78 54 39ZM81 12L81 73 95 31ZM107 37L102 79 117 26ZM144 36L121 79 148 46Z" fill="#60abd9" stroke="none"/>
+      <path d="M39 46L48 78M60 49L65 78M100 49L95 78M121 46L112 78" stroke="#285584" stroke-width="3.5"/>
+      <path d="M69 42L68 31 76 21M34 54L25 46M134 50L130 54" stroke="white" fill="none"/>
+      <path d="M24 84L39 71 58 78 80 64 102 78 121 71 136 84 132 106Q80 98 28 106Z" fill="url(#frost)"/>
+      <path d="M32 87L40 81 54 86M106 86L120 81 128 87" fill="none" stroke="white"/>
+      <path d="M57 85L80 58 103 85 80 109Z" fill="#45e7ef" stroke="#173352" stroke-width="4"/>
+      <path d="M59 85H80V106ZM80 61V85H101Z" fill="#248fc7" stroke="none"/>
+      <path d="M80 69L83 81 94 85 83 88 80 98 77 88 66 85 77 81Z" fill="white" stroke="none"/>
+    </g>
+  </g>
+</svg>

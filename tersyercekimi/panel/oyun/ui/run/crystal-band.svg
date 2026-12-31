@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="64" viewBox="0 0 1024 64">
+  <defs>
+    <linearGradient id="rock" x2="0" y2="1">
+      <stop stop-color="#5a2fa3"/><stop offset=".6" stop-color="#3c1b78"/><stop offset="1" stop-color="#1d0d42"/>
+    </linearGradient>
+    <linearGradient id="crust" x2="0" y2="1">
+      <stop stop-color="#b59cff"/><stop offset=".85" stop-color="#8f74e6"/><stop offset="1" stop-color="#7656d1"/>
+    </linearGradient>
+  </defs>
+  <!-- Koyu kristal alt tabaka (x=0 ve x=1024: y=48) -->
+  <path fill="url(#rock)" d="M0 0H1024V48L964 56 896 44 832 50 768 58 696 46 632 59 564 47 476 54 392 46 312 56 232 45 152 55 72 44 0 48Z"/>
+  <path fill="#1b0a3d" opacity=".52" d="M0 44L72 44 128 36 152 55 72 48 0 48ZM232 45L278 36 312 56ZM392 46L444 37 476 54ZM564 47L608 38 632 59ZM696 46L744 38 768 58ZM896 44L942 36 964 56 896 48Z"/>
+  <path fill="#6d3dc2" d="M72 44L104 26 128 36ZM278 36L314 28 332 46ZM608 38L644 30 662 49ZM832 50L866 30 896 44Z"/>
+  <!-- Lila kristal yüzey katmanı (x=0 ve x=1024: y=28) -->
+  <path fill="url(#crust)" d="M0 0H1024V28L968 35 904 24 838 33 776 25 712 34 656 24 602 38 528 26 442 36 352 25 288 35 218 26 154 35 92 25 42 34 0 28Z"/>
+  <path fill="#e7dcff" opacity=".32" d="M0 8L42 34 92 25 56 7ZM154 35L218 26 184 7ZM288 35L352 25 314 9ZM442 36L528 26 482 7ZM602 38L656 24 622 8ZM776 25L838 33 808 8ZM968 35L1002 8 1024 10V28Z"/>
+  <!-- Net koşu yüzeyi şeridi -->
+  <path fill="#d6c8ff" d="M0 0H1024V11H0Z"/>
+  <path fill="#efe6ff" d="M0 1H48L90 11H0ZM136 11L176 0H244L276 11ZM388 11L452 1 482 11ZM592 0H650L684 11H558ZM786 11L822 0H884L918 11ZM974 11L1012 0H1024V11Z"/>
+  <path fill="#ffffff" d="M0 0H1024V2H0Z"/>
+  <path fill="#e3d6ff" d="M0 10H1024V11H0Z"/>
+</svg>

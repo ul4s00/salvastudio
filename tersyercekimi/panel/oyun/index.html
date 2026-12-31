@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta name="robots" content="noindex, nofollow">
+    <script>(() => {
+  let panel; try { panel = parent.flipbootsPanel; } catch { /* panelin dışında açılmış */ }
+  const { store = {}, files = {} } = panel ?? {};
+  const saved = new Map(Object.entries(store));
+  Object.defineProperty(window, 'localStorage', { value: {
+    getItem: (key) => saved.get(String(key)) ?? null, setItem: (key, value) => { saved.set(String(key), String(value)); },
+    removeItem: (key) => { saved.delete(String(key)); }, clear: () => saved.clear(), key: (i) => [...saved.keys()][i] ?? null, get length() { return saved.size; },
+  } });
+  const real = window.fetch.bind(window);
+  window.fetch = (url, options) => {
+    const file = /(?:^|\/)canli\/([^?]+)/.exec(String(url))?.[1];
+    if (!file) return real(url, options);
+    return Promise.resolve(file in files ? new Response(files[file]) : new Response('', { status: 404 }));
+  };
+})();</script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#022135" />
+    <title>Ters Yerçekimi</title>
+    <meta name="description" content="Tek dokunuşla yerçekimini çevir! Minik robotla dört gezegende 40 bölüm, sonsuz mod ve yıldız mağazası. Tarayıcıda ücretsiz oyna." />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Ters Yerçekimi" />
+    <!-- Paylaşım önizlemesi (oyun salvastudio.co/tersyercekimi/ adresinde yayında) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Salva Studio" />
+    <meta property="og:title" content="Ters Yerçekimi" />
+    <meta property="og:description" content="Tek dokunuşla yerçekimini çevir! Tarayıcıda ücretsiz oyna." />
+    <meta property="og:url" content="https://salvastudio.co/tersyercekimi/" />
+    <meta property="og:image" content="https://salvastudio.co/tersyercekimi/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <style>
+      html, body { margin: 0; height: 100%; background: #022135; overflow: hidden; }
+      body { touch-action: manipulation; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
+      #game { width: 100%; height: 100%; height: 100dvh; /* dvh yoksa (iOS 15.0–15.3) % kalır */ background: #04182a url('ui/cave.svg') center / cover no-repeat; }
+      #game.mapping { background: #061735; }
+      /* Mağaza: üst ve alt şerit, mağaza arka planının (ui/shop/backdrop.svg) kenar renkleri */
+      #game.shopping { background: linear-gradient(#022135 50%, #05182f 50%); }
+      #game.playing { box-shadow: inset 0 0 0 100vmax #031327ad; }
+      #game.running { position: relative; overflow: hidden; background: #022135; box-shadow: none; }
+      /* Kayalar yalnızca tuvalin dışındaki boşlukta görünür. İç kenar bazaltın rengine erir. */
+      #game.running::before, #game.running::after {
+        content: ''; position: absolute; pointer-events: none;
+        width: var(--edge-span); height: var(--edge-gap);
+        background: url('ui/run/caveEdges.svg') center top / var(--edge-art) auto no-repeat;
+        box-shadow: inherit;
+        -webkit-mask-image: linear-gradient(var(--fade-to), black 50%, transparent);
+        mask-image: linear-gradient(var(--fade-to), black 50%, transparent);
+      }
+      #game.running::before { top: 0; left: 0; transform-origin: top left; --fade-to: to bottom; }
+      #game.running::after {
+        bottom: 0; right: 0; transform-origin: bottom right; --fade-to: to top; background-position: center bottom;
+      }
+      #game.running.side-edges::before { transform: rotate(-90deg) translateX(-100%); }
+      #game.running.side-edges::after { transform: rotate(-90deg) translateX(100%); }
+      /* Açılır pencere: oyun alanı dışındaki şeritler de kararır (overlayDim, UI.ink). */
+      #game.dimmed { box-shadow: inset 0 0 0 100vmax rgb(6 27 50 / var(--dim, 0.85)); }
+      /* Açılış: oyun görselleri yüklenirken robot, logo ve ilerleme çubuğu (Codex, ui/loading/; BootScene kaldırır).
+         Görsel iOS açılış resmiyle (ios/.../Splash.imageset, @3x 2732 px = 910 pt) aynı boyda ve tam ortada:
+         splash.svg'nin 600 birimi açılış resminde 589 px = 196 pt eder. */
+      #splash { position: fixed; inset: 0; background: #022135; transition: opacity .35s; z-index: 1; }
+      #splash img { position: absolute; left: 50%; top: 50%; width: 196px; height: 196px; margin: -98px 0 0 -98px; }
+      #splash .wordmark { top: calc(50% + 10px); width: 181px; height: auto; margin: 0 0 0 -90.5px; }
+      #splash div { position: absolute; left: 50%; top: calc(50% + 118px); width: 180px; height: 18px; margin-left: -90px;
+        background: url('ui/loading/loadbar.svg') center / 100% 100% no-repeat; }
+      /* Çerçevenin iç boşluğu (400×40 çizimde 382×22, kenardan 9 birim) sarıyla dolar. */
+      #splash div::after { content: ''; position: absolute; left: 4px; top: 4px; height: 10px; border-radius: 5px;
+        width: calc((100% - 8px) * var(--load, 0)); background: #ffd84d; transition: width .2s; }
+      #splash.done { opacity: 0; pointer-events: none; }
+    </style>
+    <script type="module" crossorigin src="./assets/index-BbsWFJcV.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C1kFf6M-.css">
+  </head>
+  <body>
+    <div id="game"></div>
+    <div id="splash" aria-label="Yükleniyor"><img src="ui/loading/pilot.svg" alt="" /><img class="wordmark" hidden alt="" /><div></div></div>
+  </body>
+</html>

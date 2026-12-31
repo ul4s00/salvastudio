@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="64" viewBox="0 0 1024 64">
+  <defs>
+    <linearGradient id="rock" x2="0" y2="1">
+      <stop stop-color="#2975b5"/><stop offset=".6" stop-color="#154782"/><stop offset="1" stop-color="#0a224a"/>
+    </linearGradient>
+    <linearGradient id="ice" x2="0" y2="1">
+      <stop stop-color="#bfe6ff"/><stop offset=".85" stop-color="#8cc4e8"/><stop offset="1" stop-color="#62a8d9"/>
+    </linearGradient>
+  </defs>
+  <!-- Buz altı ve küçük sarkıt dişleri (x=0 ve x=1024: y=48) -->
+  <path fill="url(#rock)" d="M0 0H1024V48L982 54 956 44 926 59 896 46 842 52 796 44 762 60 726 45 662 52 612 43 576 59 536 46 472 52 424 44 386 58 346 45 282 52 228 43 192 60 156 45 96 52 52 43 24 56 0 48Z"/>
+  <path fill="#081c3d" opacity=".5" d="M0 44L52 43 96 52 52 47 0 48ZM192 60L228 38 256 48ZM386 58L424 38 456 48ZM576 59L612 38 644 48ZM762 60L796 38 832 48ZM926 59L956 38 982 54Z"/>
+  <path fill="#48a8e3" opacity=".55" d="M24 56L40 30 52 43ZM192 60L208 32 228 43ZM576 59L592 30 612 43ZM926 59L942 32 956 44Z"/>
+  <!-- Buzul orta katman (x=0 ve x=1024: y=28) -->
+  <path fill="url(#ice)" d="M0 0H1024V28L972 35 912 24 846 34 784 25 718 35 662 24 606 37 534 25 446 36 358 24 292 35 224 25 158 36 96 24 46 34 0 28Z"/>
+  <path fill="#ffffff" opacity=".36" d="M0 8L46 34 96 24 60 7ZM158 36L224 25 188 7ZM292 35L358 24 320 8ZM446 36L534 25 488 7ZM606 37L662 24 628 7ZM784 25L846 34 816 7ZM972 35L1006 8 1024 10V28Z"/>
+  <!-- Net kar-buz koşu yüzeyi şeridi (Buzora yakut sütunu karıyla uyumlu #e6f6ff) -->
+  <path fill="#e6f6ff" d="M0 0H1024V11H0Z"/>
+  <path fill="#ffffff" d="M0 1H52L94 11H0ZM142 11L184 0H252L284 11ZM394 11L458 1 488 11ZM598 0H658L690 11H564ZM792 11L828 0H890L924 11ZM978 11L1014 0H1024V11Z"/>
+  <path fill="#ffffff" d="M0 0H1024V2H0Z"/>
+  <path fill="#d4f2ff" d="M0 10H1024V11H0Z"/>
+</svg>

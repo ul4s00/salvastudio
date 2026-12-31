@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="512" viewBox="0 0 1024 512">
+  <defs>
+    <linearGradient id="ridge" x1=".5" y1="0" x2=".5" y2=".65">
+      <stop stop-color="#114b8c"/><stop offset=".55" stop-color="#2285cf"/><stop offset="1" stop-color="#4abbf0"/>
+    </linearGradient>
+    <linearGradient id="cliff" x1=".5" y1="0" x2=".5" y2=".52">
+      <stop stop-color="#082452"/><stop offset="1" stop-color="#145aa1"/>
+    </linearGradient>
+  </defs>
+  <!-- Kesintisiz buzul dağ zirveleri (x=0 ve x=1024: y=148) -->
+  <path fill="url(#ridge)" d="M0 148L56 122 92 86 134 134 192 126 246 178 296 164 338 112 376 172 442 224 508 212 562 152 602 104 646 160 698 148 738 88 780 148 844 184 896 146 942 114 984 152 1024 148V512H0Z"/>
+  <path fill="#ccf8ff" opacity=".32" d="M56 122L92 86 96 162 56 154ZM296 164L338 112 340 192 302 184ZM562 152L602 104 606 184 568 176ZM698 148L738 88 742 174 704 168ZM896 146L942 114 944 178 904 170Z"/>
+  <!-- Ön lacivert buzul kayalığı (x=0 ve x=1024: y=188) -->
+  <path fill="url(#cliff)" d="M0 188L46 170 96 184 144 156 186 218 248 242 306 270 368 256 426 292 486 294 542 256 594 216 646 192 692 146 742 142 786 196 846 236 904 246 958 198 1024 188V512H0Z"/>
+  <path fill="#041538" opacity=".36" d="M144 156L186 218 158 238 134 206ZM426 292L486 294 456 326ZM692 146L742 142 718 196 678 196ZM958 198L1024 188 994 230Z"/>
+</svg>

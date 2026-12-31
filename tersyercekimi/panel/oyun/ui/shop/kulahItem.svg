@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120">
+  <title>Kış külahı</title>
+  <desc>Winter hat</desc>
+  <defs>
+    <linearGradient id="kulahItemIce" x2=".22" y2="1">
+      <stop stop-color="#93faff"/><stop offset=".52" stop-color="#27c8f5"/><stop offset="1" stop-color="#2060c7"/>
+    </linearGradient>
+    <linearGradient id="kulahItemFur" x2="0" y2="1">
+      <stop stop-color="#ffffff"/><stop offset=".52" stop-color="#f2fdff"/><stop offset="1" stop-color="#a6d6ed"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(5 80 60)" stroke="#051a2f" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <g id="kulahItemHat">
+      <path d="M20 85C20 36 48 14 90 13Q118 10 135 46L114 53L108 44Q116 55 130 81Z" fill="url(#kulahItemIce)"/>
+      <path d="M108 44Q97 31 84 34Q106 41 111 72L127 80Z" fill="#1761bb" stroke="none"/>
+      <path d="M108 44Q102 36 94 35M35 71L49 63M111 72L99 63" fill="none" stroke="#0c6caa" stroke-width="3.5"/>
+      <path d="M38 45Q48 31 66 27M75 25L78 24" fill="none" stroke="#ccffff" stroke-width="5"/>
+      <path d="M75 38V63M64 44L86 57M64 57L86 44" stroke="#f4ffff" stroke-width="4"/>
+      <path d="M16 91Q12 77 27 74Q32 67 43 70Q50 64 61 68Q72 62 81 67Q93 62 102 68Q113 65 120 71Q133 68 137 77Q149 81 143 94Q144 110 128 106Q118 110 110 103Q99 107 91 102Q80 106 70 102Q59 107 51 104Q43 110 33 106Q15 111 16 91Z" fill="url(#kulahItemFur)"/>
+      <path d="M26 86Q28 81 35 81M48 78L54 77M48 97Q45 94 45 91M101 97Q105 95 105 91" fill="none" stroke="#b1dcef" stroke-width="3.5"/>
+      <path d="M114 48Q111 38 120 35Q125 26 135 32Q146 29 148 40Q157 47 150 56Q150 67 139 67Q131 76 123 67Q112 68 113 57Q108 53 114 48Z" fill="url(#kulahItemFur)"/>
+      <path d="M121 47Q122 42 129 41" fill="none" stroke="white" stroke-width="5"/>
+    </g>
+  </g>
+</svg>

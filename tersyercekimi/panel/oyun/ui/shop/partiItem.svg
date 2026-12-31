@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120">
+  <title>Parti şapkası</title>
+  <desc>Party hat</desc>
+  <defs>
+    <linearGradient id="partiItemCone" x2=".32" y2="1">
+      <stop stop-color="#e8b8ff"/><stop offset=".52" stop-color="#a067f5"/><stop offset="1" stop-color="#5830aa"/>
+    </linearGradient>
+    <linearGradient id="partiItemMint" x2="0" y2="1">
+      <stop stop-color="#a4ffed"/><stop offset=".52" stop-color="#4ff5d6"/><stop offset="1" stop-color="#0eb8b6"/>
+    </linearGradient>
+    <linearGradient id="partiItemRibbon" x2=".12" y2="1">
+      <stop stop-color="#ffcbfa"/><stop offset=".52" stop-color="#ff85da"/><stop offset="1" stop-color="#cb469e"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(5 80 60)" stroke="#051a2f" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <g id="partiItemHat">
+      <path d="M13 97L55 27Q60 20 66 27L137 97Z" fill="url(#partiItemCone)"/>
+      <path d="M36 58Q60 54 79 40L89 50Q67 67 27 73Z" fill="url(#partiItemMint)" stroke="none"/>
+      <path d="M17 90Q67 82 101 62L113 74Q94 88 56 96H14Z" fill="url(#partiItemRibbon)" stroke="none"/>
+      <path d="M13 97L55 27Q60 20 66 27L137 97" fill="none"/>
+      <g stroke="none" fill="#fff8f0">
+        <circle cx="59" cy="42" r="4"/><circle cx="46" cy="77" r="4"/>
+        <circle cx="82" cy="63" r="4"/><circle cx="109" cy="85" r="3.5"/>
+      </g>
+      <path d="M39 67L48 65M68 85L76 82" stroke="#fff6ff" stroke-width="3.5"/>
+      <path d="M17 92Q80 83 136 92Q144 93 144 101Q144 110 135 109Q80 100 18 109Q9 110 9 101Q9 94 17 92Z" fill="url(#partiItemMint)"/>
+      <path d="M22 99L47 96M56 95H60" stroke="#e4fffb" stroke-width="3.5"/>
+      <g transform="translate(-21 1)">
+        <path d="M81 31Q70 24 61 30Q51 31 54 22Q58 11 72 19Q66 4 80 5Q91 6 86 20Q99 7 108 19Q113 30 102 29Q90 24 85 32Z" fill="url(#partiItemRibbon)"/>
+      <path d="M62 22L66 22M77 11L78 14M98 19L102 21" stroke="#ffe3fb" stroke-width="3.5"/>
+      <circle cx="82" cy="29" r="7" fill="#62ffe6" stroke-width="3.5"/>
+      </g>
+    </g>
+  </g>
+</svg>

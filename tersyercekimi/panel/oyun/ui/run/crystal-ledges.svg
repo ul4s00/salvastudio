@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="512" viewBox="0 0 1024 512">
+  <defs>
+    <linearGradient id="cliff" x1=".5" y1="0" x2=".5" y2="1">
+      <stop stop-color="#190a40"/><stop offset="1" stop-color="#3c197a"/>
+    </linearGradient>
+    <radialGradient id="pool">
+      <stop stop-color="#7c35c9"/><stop offset="1" stop-color="#381570" stop-opacity="0"/>
+    </radialGradient>
+    <g id="prism">
+      <path fill="#9d3ee8" d="M0 0L-8 -44 6 -68 21 -46 15 -2Z"/>
+      <path fill="#541ba3" d="M15 -2L21 -46 7 -38 5 0Z"/>
+      <path fill="#df87ff" d="M-8 -44L6 -68 21 -46 7 -38Z"/>
+      <path fill="#fde9ff" d="M-8 -44L6 -68 7 -38Z"/>
+      <path fill="#c263ff" d="M5 0L7 -38 -8 -44 6 -36Z"/>
+    </g>
+    <g id="cluster">
+      <use xlink:href="#prism" transform="translate(-20 2) rotate(-28) scale(.66)"/>
+      <use xlink:href="#prism" transform="rotate(3)"/>
+      <use xlink:href="#prism" transform="translate(21 4) rotate(26) scale(.56)"/>
+      <path fill="#4b1b8c" d="M-36 2L-16 -5 16 -3 38 3 28 8 -32 7Z"/>
+    </g>
+  </defs>
+  <!-- Ledge üstünde parlayan ametist kümeleri -->
+  <use xlink:href="#cluster" transform="translate(88 282) rotate(8) scale(.92)"/>
+  <use xlink:href="#cluster" transform="translate(468 296) rotate(-8) scale(.86)"/>
+  <use xlink:href="#cluster" transform="translate(724 254) rotate(6) scale(-1.05 1.05)"/>
+  <use xlink:href="#cluster" transform="translate(932 308) rotate(-14) scale(.76)"/>
+  <!-- Kesintisiz ön kayalıklar (x=0 ve x=1024: y=266) -->
+  <path fill="url(#cliff)" d="M0 266L78 278 134 294 172 332 248 352 326 364 416 334 468 290 542 284 606 308 666 266 722 246 786 258 844 302 908 320 966 286 1024 266V512H0Z"/>
+  <path fill="#11062e" opacity=".4" d="M0 512L292 424 446 384 532 344 598 324 666 266 722 246 776 256 816 306 888 324 966 286 1024 266V512Z"/>
+  <path fill="#230f54" d="M0 266L134 294 172 332 268 360 364 378 514 396 584 370 648 346 742 326 818 354 902 340 966 286 1024 266V512H0Z"/>
+  <ellipse fill="url(#pool)" cx="512" cy="508" rx="512" ry="228"/>
+</svg>

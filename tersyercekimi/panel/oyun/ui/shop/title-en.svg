@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="140" viewBox="0 0 720 140">
+  <title>Star Shop</title>
+  <defs><linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fffab3"/><stop offset="1" stop-color="#ffac26"/></linearGradient></defs>
+  <g text-anchor="middle" font-family="Arial, sans-serif" font-size="50" font-weight="900" stroke-linejoin="round">
+    <text x="326" y="88" fill="#041327" stroke="#041327" stroke-width="6">STAR SHOP</text>
+    <text x="326" y="83" fill="url(#gold)" stroke="#ffc646">STAR SHOP</text>
+  </g>
+</svg>

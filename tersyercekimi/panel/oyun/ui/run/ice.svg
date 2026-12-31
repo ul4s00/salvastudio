@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <title>Buzora — Buzul Kemeri</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#061130"/><stop offset=".28" stop-color="#0d3573"/>
+      <stop offset=".58" stop-color="#1774bf"/><stop offset=".82" stop-color="#3bb6eb"/><stop offset="1" stop-color="#0f4e8f"/>
+    </linearGradient>
+    <radialGradient id="day" cx=".63" cy=".58" r=".56" gradientTransform="translate(0 .23) scale(1 .62)">
+      <stop stop-color="#d4fcff"/><stop offset=".28" stop-color="#76e4ff" stop-opacity=".75"/><stop offset=".72" stop-color="#229ee0" stop-opacity=".18"/><stop offset="1" stop-color="#125ca8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="aurora" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#48ffe0" stop-opacity="0"/><stop offset=".28" stop-color="#62ffe6" stop-opacity=".26"/>
+      <stop offset=".62" stop-color="#73c2ff" stop-opacity=".22"/><stop offset="1" stop-color="#a69eff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="light" x2="0" y2="1">
+      <stop stop-color="#ccf9ff" stop-opacity=".08"/><stop offset=".5" stop-color="#8ceeff" stop-opacity=".2"/><stop offset="1" stop-color="#5cd4ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="arch" x1=".5" y1=".04" x2=".38" y2=".9">
+      <stop stop-color="#5ec4f2"/><stop offset=".28" stop-color="#1f7ec9"/><stop offset=".64" stop-color="#12589e"/><stop offset="1" stop-color="#3aaae3"/>
+    </linearGradient>
+    <linearGradient id="shade" x1=".52" y1=".1" x2=".32" y2="1">
+      <stop stop-color="#0b316b"/><stop offset=".6" stop-color="#155da3"/><stop offset="1" stop-color="#2e96d4"/>
+    </linearGradient>
+    <linearGradient id="rim" x1=".94" y1=".04" x2=".08" y2="1">
+      <stop stop-color="#f2feff"/><stop offset=".5" stop-color="#9cf0ff" stop-opacity=".85"/><stop offset="1" stop-color="#4ec2f5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="spire" x1=".25" y1=".1" x2=".42" y2="1">
+      <stop stop-color="#0a2b61"/><stop offset="1" stop-color="#1d74bd"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H800V800H0Z"/>
+  <path fill="url(#day)" d="M0 0H800V800H0Z"/>
+  <!-- Kutup ışıkları (aurora) -->
+  <path fill="url(#aurora)" d="M0 116Q168 48 344 106T724 84L800 68V154Q634 186 462 146T0 186Z"/>
+  <path fill="url(#aurora)" opacity=".65" d="M84 44Q268 12 464 78T800 42V102Q624 138 434 94T84 114Z"/>
+  <!-- Buz ışığı huzmeleri -->
+  <path fill="url(#light)" d="M188 0H264L16 502H0V314Z"/>
+  <path fill="url(#light)" d="M250 0H334L144 478H12Z"/>
+  <!-- Uzaktaki buzul zirveleri -->
+  <path fill="#1b79c4" d="M0 468L92 430 166 452 232 414 274 434 304 374 334 426 422 468 478 456 508 408 536 454 612 476 694 434 748 406 800 424V800H0Z"/>
+  <path fill="#7ee8ff" opacity=".28" d="M232 414L236 464 196 458ZM304 374L308 454 274 434ZM508 408L510 472 478 456ZM748 406L744 468 694 434Z"/>
+  <path fill="#339ee0" d="M284 498L422 472 504 494 596 502 706 458 800 466V800H284Z"/>
+  <!-- Sol buzul kulesi -->
+  <path fill="url(#spire)" d="M0 302L36 266 56 280 76 206 96 238 112 318 138 344 156 306 174 388 238 416 286 476 296 568H0Z"/>
+  <path fill="#c8f8ff" opacity=".36" d="M36 266L56 280 42 326ZM76 206L82 308 56 280ZM156 306L158 378 138 344Z"/>
+  <!-- Dev Buzul Kemeri -->
+  <path fill="url(#arch)" d="M228 506L324 426 346 392 364 382 380 326 408 302 426 254 464 232 496 204 542 194 584 186 628 202 666 226 704 264 734 304 764 330 800 354V588L604 558 626 496 648 452 670 424 666 376 650 332 624 302 592 284 558 280 522 292 492 318 462 362 444 416 438 480 454 522Z"/>
+  <!-- Kemer omuzlarından sarkan ince kristal sarkıt iğneleri -->
+  <path fill="#b8f6ff" opacity=".68" d="M472 346L477 386 483 330ZM496 314L500 342 505 304ZM626 304L631 344 636 316ZM646 326L650 356 654 338Z"/>
+  <path fill="url(#shade)" d="M390 512L410 398 444 334 476 292 518 264 568 250 622 262 664 294 694 344 708 408 674 506 608 554 626 496 648 452 670 424 666 376 650 332 624 302 592 284 558 280 522 292 492 318 462 362 444 416 438 480 454 522Z"/>
+  <!-- Parlayan kar ve buz kenar ışığı -->
+  <path fill="url(#rim)" d="M364 382L380 326 408 302 426 254 464 232 496 204 542 194 584 186 628 202 586 204 544 214 502 226 468 250 436 276 412 312 386 342 372 386Z"/>
+  <path fill="#ffffff" opacity=".52" d="M426 254L440 270 408 302ZM496 204L514 220 468 236ZM584 186L596 202 544 212Z"/>
+  <!-- Kemer altında buzlu halkalı hilal ve kar parıltıları -->
+  <ellipse cx="566" cy="348" rx="36" ry="8.5" transform="rotate(-18 566 348)" fill="none" stroke="#a6f5ff" stroke-width="2.5" opacity=".68"/>
+  <path fill="#e3feff" d="M560 332A19 19 0 1 0 579 360 18 18 0 0 1 560 332Z"/>
+  <g fill="#f0feff" opacity=".84">
+    <path d="M506 392l4 6-4 6-4-6ZM624 364l3 5-3 5-3-5ZM336 218l4 6-4 6-4-6ZM152 152l3 5-3 5-3-5Z"/>
+    <circle cx="482" cy="436" r="2.5"/><circle cx="608" cy="422" r="2.5"/><circle cx="246" cy="288" r="2"/>
+  </g>
+  <!-- Alt buzul pus tepesi -->
+  <path fill="#1b79c4" d="M0 492L218 470 364 498 486 512 606 516 706 466 764 430 800 422V800H0Z"/>
+</svg>

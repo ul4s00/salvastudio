@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120">
+  <title>Korsan şapkası</title>
+  <desc>Pirate hat</desc>
+  <defs>
+    <linearGradient id="korsanItemNavy" x2=".12" y2="1">
+      <stop stop-color="#446089"/><stop offset=".52" stop-color="#243a61"/><stop offset="1" stop-color="#0c1b37"/>
+    </linearGradient>
+    <linearGradient id="korsanItemTrim" x2="0" y2="1">
+      <stop stop-color="#fff1b6"/><stop offset=".52" stop-color="#eeb05b"/><stop offset="1" stop-color="#bc672d"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(5 80 60)" stroke="#051a2f" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <g id="korsanItemHat">
+      <path d="M20 73Q48 44 83 45Q122 41 143 70L132 92H29Z" fill="#0b1932"/>
+      <path d="M29 97Q13 84 6 53Q4 40 17 45C47 58 48 14 83 14C119 14 118 58 144 45Q158 40 154 55Q147 85 132 97Z" fill="url(#korsanItemTrim)"/>
+      <path d="M33 94Q22 83 16 55C47 63 56 24 83 24C111 24 119 65 144 55Q138 82 127 94Z" fill="url(#korsanItemNavy)" stroke-width="3.5"/>
+      <path d="M29 72Q39 77 54 73M116 72Q126 74 133 67" fill="none" stroke="#506b91" stroke-width="3.5"/>
+      <path d="M50 39Q61 25 73 22M82 20H85M12 51L14 58M146 51L149 50" stroke="#fff6dc" stroke-width="3.5" fill="none"/>
+      <path d="M26 89Q80 80 134 89Q140 90 138 97L136 102Q135 106 128 105Q80 98 32 105Q25 106 24 100L22 95Q21 90 26 89Z" fill="url(#korsanItemNavy)"/>
+      <path d="M32 96Q80 89 128 96" stroke="url(#korsanItemTrim)" stroke-width="5" fill="none"/>
+      <g transform="translate(85 59)" stroke-width="3.5">
+        <path d="M-5-22H5L6-16 10-14 16-17 22-7 17-3V3L22 7 16 17 10 14 6 16 5 22H-5L-6 16-10 14-16 17-22 7-17 3V-3L-22-7-16-17-10-14-6-16Z" fill="#fff4d9"/>
+        <circle r="8" fill="#142948"/>
+      </g>
+    </g>
+  </g>
+</svg>
